@@ -1,548 +1,1461 @@
 [
     {
-        "file": "IMG_3631.jpg",
+        "file": "IMG_3631.JPG",
         "categoria": "strutture",
         "titolo": "Torrazzo di Cremona sotto l'arco",
-        "tags": ["torrazzo", "duomo di cremona", "cremona", "lombardia", "torre", "campanile", "arco", "notte", "sera", "cielo blu", "illuminazione", "architettura", "storia", "mattoni", "cuspide"]
+        "tags": [
+            "torrazzo",
+            "duomo di cremona",
+            "cremona",
+            "lombardia",
+            "torre",
+            "campanile",
+            "arco",
+            "notte",
+            "sera",
+            "cielo blu",
+            "illuminazione",
+            "architettura",
+            "storia",
+            "mattoni",
+            "cuspide"
+        ]
     },
     {
-        "file": "IMG_3632.jpg",
+        "file": "IMG_3632.JPG",
         "categoria": "strutture",
         "titolo": "Cuspide del Torrazzo nella notte",
-        "tags": ["torrazzo", "duomo di cremona", "cremona", "lombardia", "torre", "campanile", "cuspide", "notte", "cielo notturno", "blu scuro", "illuminazione", "architettura", "storia", "mattoni"]
+        "tags": [
+            "torrazzo",
+            "duomo di cremona",
+            "cremona",
+            "lombardia",
+            "torre",
+            "campanile",
+            "cuspide",
+            "notte",
+            "cielo notturno",
+            "blu scuro",
+            "illuminazione",
+            "architettura",
+            "storia",
+            "mattoni"
+        ]
     },
     {
-        "file": "IMG_3634.jpg",
+        "file": "IMG_3634.JPG",
         "categoria": "strutture",
         "titolo": "Duomo di Cremona illuminato",
-        "tags": ["duomo di cremona", "cattedrale", "cremona", "lombardia", "facciata", "rosone", "archi", "notte", "sera", "illuminazione", "architettura", "romanico", "gotico", "storia"]
+        "tags": [
+            "duomo di cremona",
+            "cattedrale",
+            "cremona",
+            "lombardia",
+            "facciata",
+            "rosone",
+            "archi",
+            "notte",
+            "sera",
+            "illuminazione",
+            "architettura",
+            "romanico",
+            "gotico",
+            "storia"
+        ]
     },
     {
-        "file": "IMG_3635.jpg",
+        "file": "IMG_3635.JPG",
         "categoria": "strutture",
         "titolo": "Torrazzo e orologio astronomico",
-        "tags": ["torrazzo", "orologio astronomico", "duomo di cremona", "cremona", "lombardia", "torre", "notte", "illuminazione", "architettura", "storia", "mattoni", "quadrante"]
+        "tags": [
+            "torrazzo",
+            "orologio astronomico",
+            "duomo di cremona",
+            "cremona",
+            "lombardia",
+            "torre",
+            "notte",
+            "illuminazione",
+            "architettura",
+            "storia",
+            "mattoni",
+            "quadrante"
+        ]
     },
     {
-        "file": "IMG_3639.jpg",
+        "file": "IMG_3639.JPG",
         "categoria": "strutture",
         "titolo": "Violino e putto sospesi",
-        "tags": ["violino", "liuteria", "cremona", "putto", "angelo", "scultura", "legno", "musica", "strumento musicale", "sospeso", "luce", "dettaglio", "arte", "museo"]
+        "tags": [
+            "violino",
+            "liuteria",
+            "cremona",
+            "putto",
+            "angelo",
+            "scultura",
+            "legno",
+            "musica",
+            "strumento musicale",
+            "sospeso",
+            "luce",
+            "dettaglio",
+            "arte",
+            "museo"
+        ]
     },
     {
-        "file": "IMG_3640.jpg",
+        "file": "IMG_3640.JPG",
         "categoria": "strutture",
         "titolo": "Putto dorato sospeso",
-        "tags": ["putto", "angelo", "scultura", "dorato", "cremona", "arte", "dettaglio", "sospeso", "luce", "sfondo scuro", "violino"]
+        "tags": [
+            "putto",
+            "angelo",
+            "scultura",
+            "dorato",
+            "cremona",
+            "arte",
+            "dettaglio",
+            "sospeso",
+            "luce",
+            "sfondo scuro",
+            "violino"
+        ]
     },
     {
-        "file": "IMG_3647.jpg",
+        "file": "IMG_3647.JPG",
         "categoria": "strutture",
         "titolo": "Volta affrescata e mattoni",
-        "tags": ["volta", "affreschi", "mattoni", "arco", "architettura", "cremona", "luce calda", "monofora", "storia", "interno", "dettaglio"]
+        "tags": [
+            "volta",
+            "affreschi",
+            "mattoni",
+            "arco",
+            "architettura",
+            "cremona",
+            "luce calda",
+            "monofora",
+            "storia",
+            "interno",
+            "dettaglio"
+        ]
     },
     {
-        "file": "QR0A1698.jpg",
+        "file": "QR0A1698.JPG",
         "categoria": "paesaggi",
         "titolo": "Case sul Mincio e cipresso",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "valeggio sul mincio", "veneto", "borgo", "case", "cipresso", "ponte", "acqua", "riflessi", "autunno", "paesaggio", "natura"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "valeggio sul mincio",
+            "veneto",
+            "borgo",
+            "case",
+            "cipresso",
+            "ponte",
+            "acqua",
+            "riflessi",
+            "autunno",
+            "paesaggio",
+            "natura"
+        ]
     },
     {
-        "file": "QR0A1701.jpg",
+        "file": "QR0A1701.JPG",
         "categoria": "strutture",
         "titolo": "Ponte Visconteo e Mincio",
-        "tags": ["borghetto sul mincio", "ponte visconteo", "fiume mincio", "mincio", "fortezza", "torre", "acqua", "corrente", "schiuma", "canne", "borgo", "storia", "paesaggio"]
+        "tags": [
+            "borghetto sul mincio",
+            "ponte visconteo",
+            "fiume mincio",
+            "mincio",
+            "fortezza",
+            "torre",
+            "acqua",
+            "corrente",
+            "schiuma",
+            "canne",
+            "borgo",
+            "storia",
+            "paesaggio"
+        ]
     },
     {
-        "file": "QR0A1703.jpg",
+        "file": "QR0A1703.JPG",
         "categoria": "paesaggi",
         "titolo": "Diga e borgo sul Mincio",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "diga", "cascata", "schiuma", "borgo", "case", "collina", "alberi", "edera", "canne", "paesaggio", "acqua"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "diga",
+            "cascata",
+            "schiuma",
+            "borgo",
+            "case",
+            "collina",
+            "alberi",
+            "edera",
+            "canne",
+            "paesaggio",
+            "acqua"
+        ]
     },
     {
-        "file": "QR0A1710.jpg",
+        "file": "QR0A1710.JPG",
         "categoria": "paesaggi",
         "titolo": "Rampicante rosso e borgo",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "rampicante", "foglie rosse", "autunno", "borgo", "case", "acqua", "riflessi", "collina", "paesaggio", "natura"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "rampicante",
+            "foglie rosse",
+            "autunno",
+            "borgo",
+            "case",
+            "acqua",
+            "riflessi",
+            "collina",
+            "paesaggio",
+            "natura"
+        ]
     },
     {
-        "file": "QR0A1712.jpg",
+        "file": "QR0A1712.JPG",
         "categoria": "paesaggi",
         "titolo": "Riflessi del sole sul Mincio",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "riflessi", "sole", "acqua", "luce", "borgo", "rampicante rosso", "autunno", "paesaggio"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "riflessi",
+            "sole",
+            "acqua",
+            "luce",
+            "borgo",
+            "rampicante rosso",
+            "autunno",
+            "paesaggio"
+        ]
     },
     {
-        "file": "QR0A1713.jpg",
+        "file": "QR0A1713.JPG",
         "categoria": "paesaggi",
         "titolo": "Borgo sull'acqua controluce",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "controluce", "sole", "riflessi", "acqua", "borgo", "case", "paesaggio"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "controluce",
+            "sole",
+            "riflessi",
+            "acqua",
+            "borgo",
+            "case",
+            "paesaggio"
+        ]
     },
     {
-        "file": "QR0A1716.jpg",
+        "file": "QR0A1716.JPG",
         "categoria": "paesaggi",
         "titolo": "Valle e cipressi nella foschia",
-        "tags": ["borghetto sul mincio", "dintorni", "valle", "colline", "cipressi", "viale", "foschia", "nebbia", "campi", "alberi", "paesaggio", "natura"]
+        "tags": [
+            "borghetto sul mincio",
+            "dintorni",
+            "valle",
+            "colline",
+            "cipressi",
+            "viale",
+            "foschia",
+            "nebbia",
+            "campi",
+            "alberi",
+            "paesaggio",
+            "natura"
+        ]
     },
     {
-        "file": "QR0A1745.jpg",
+        "file": "QR0A1745.JPG",
         "categoria": "macro",
         "titolo": "Grata e catene arrugginite",
-        "tags": ["borghetto sul mincio", "grata", "catene", "ferro", "ruggine", "arrugginito", "metallo", "muro", "pietra", "mattoni", "luce", "dettaglio", "texture"]
+        "tags": [
+            "borghetto sul mincio",
+            "grata",
+            "catene",
+            "ferro",
+            "ruggine",
+            "arrugginito",
+            "metallo",
+            "muro",
+            "pietra",
+            "mattoni",
+            "luce",
+            "dettaglio",
+            "texture"
+        ]
     },
     {
-        "file": "QR0A1746.jpg",
+        "file": "QR0A1746.JPG",
         "categoria": "macro",
         "titolo": "Maglie di catena arrugginite",
-        "tags": ["borghetto sul mincio", "catena", "maglie", "ferro", "ruggine", "arrugginito", "metallo", "macro", "dettaglio", "sfocato", "luce", "ragnatela"]
+        "tags": [
+            "borghetto sul mincio",
+            "catena",
+            "maglie",
+            "ferro",
+            "ruggine",
+            "arrugginito",
+            "metallo",
+            "macro",
+            "dettaglio",
+            "sfocato",
+            "luce",
+            "ragnatela"
+        ]
     },
     {
-        "file": "QR0A1748.jpg",
+        "file": "QR0A1748.JPG",
         "categoria": "fauna",
         "titolo": "Cigno e torre sul Mincio",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "cigno", "uccello", "fauna", "torre", "ponte visconteo", "riflessi", "acqua", "natura", "paesaggio"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "cigno",
+            "uccello",
+            "fauna",
+            "torre",
+            "ponte visconteo",
+            "riflessi",
+            "acqua",
+            "natura",
+            "paesaggio"
+        ]
     },
     {
-        "file": "QR0A1749.jpg",
+        "file": "QR0A1749.JPG",
         "categoria": "fauna",
         "titolo": "Cigno e riflesso della torre",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "cigno", "uccello", "fauna", "torre", "riflessi", "onde", "acqua", "natura"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "cigno",
+            "uccello",
+            "fauna",
+            "torre",
+            "riflessi",
+            "onde",
+            "acqua",
+            "natura"
+        ]
     },
     {
-        "file": "QR0A1750.jpg",
+        "file": "QR0A1750.JPG",
         "categoria": "paesaggi",
         "titolo": "Canale con cigno e torre",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "canale", "cigno", "torre", "riflessi", "muro giallo", "acqua", "borgo", "paesaggio"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "canale",
+            "cigno",
+            "torre",
+            "riflessi",
+            "muro giallo",
+            "acqua",
+            "borgo",
+            "paesaggio"
+        ]
     },
     {
-        "file": "QR0A1751.jpg",
+        "file": "QR0A1751.JPG",
         "categoria": "strutture",
         "titolo": "Torre e ponte sul Mincio",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "torre", "ponte visconteo", "ponte", "fortezza", "riflessi", "acqua", "canne", "architettura", "storia"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "torre",
+            "ponte visconteo",
+            "ponte",
+            "fortezza",
+            "riflessi",
+            "acqua",
+            "canne",
+            "architettura",
+            "storia"
+        ]
     },
     {
-        "file": "QR0A1757.jpg",
+        "file": "QR0A1757.JPG",
         "categoria": "paesaggi",
         "titolo": "Casa arancione e cipresso sul fiume",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "casa arancione", "cipresso", "barca", "acqua", "corrente", "alberi", "autunno", "paesaggio", "borgo"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "casa arancione",
+            "cipresso",
+            "barca",
+            "acqua",
+            "corrente",
+            "alberi",
+            "autunno",
+            "paesaggio",
+            "borgo"
+        ]
     },
     {
-        "file": "QR0A1758.jpg",
+        "file": "QR0A1758.JPG",
         "categoria": "strutture",
         "titolo": "Facciata arancione sul Mincio",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "facciata", "casa arancione", "cipresso", "barca", "camini", "rami", "acqua", "architettura", "borgo"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "facciata",
+            "casa arancione",
+            "cipresso",
+            "barca",
+            "camini",
+            "rami",
+            "acqua",
+            "architettura",
+            "borgo"
+        ]
     },
     {
-        "file": "QR0A1759.jpg",
+        "file": "QR0A1759.JPG",
         "categoria": "paesaggi",
         "titolo": "Borgo e corrente sul Mincio",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "borgo", "case", "torre", "corrente", "acqua", "ombrelloni", "rami", "paesaggio"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "borgo",
+            "case",
+            "torre",
+            "corrente",
+            "acqua",
+            "ombrelloni",
+            "rami",
+            "paesaggio"
+        ]
     },
     {
-        "file": "QR0A1761.jpg",
+        "file": "QR0A1761.JPG",
         "categoria": "acqua",
         "titolo": "Corrente del Mincio verso la torre",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "acqua", "corrente", "onde", "schiuma", "torre", "ponte visconteo", "erba", "sasso", "natura"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "acqua",
+            "corrente",
+            "onde",
+            "schiuma",
+            "torre",
+            "ponte visconteo",
+            "erba",
+            "sasso",
+            "natura"
+        ]
     },
     {
-        "file": "QR0A1769.jpg",
+        "file": "QR0A1769.JPG",
         "categoria": "paesaggi",
         "titolo": "Case affacciate sulla diga",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "case", "borgo", "diga", "cascata", "schiuma", "riflessi", "acqua", "collina", "paesaggio"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "case",
+            "borgo",
+            "diga",
+            "cascata",
+            "schiuma",
+            "riflessi",
+            "acqua",
+            "collina",
+            "paesaggio"
+        ]
     },
     {
-        "file": "QR0A1770.jpg",
+        "file": "QR0A1770.JPG",
         "categoria": "paesaggi",
         "titolo": "Diga, canneti e borgo",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "diga", "schiuma", "canneti", "spighe", "alberi", "borgo", "case", "acqua", "paesaggio", "natura"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "diga",
+            "schiuma",
+            "canneti",
+            "spighe",
+            "alberi",
+            "borgo",
+            "case",
+            "acqua",
+            "paesaggio",
+            "natura"
+        ]
     },
     {
-        "file": "QR0A1783.jpg",
+        "file": "QR0A1783.JPG",
         "categoria": "paesaggi",
         "titolo": "Rampicante rosso e borgo sul fiume",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "rampicante rosso", "autunno", "borgo", "case", "acqua", "riflessi", "collina", "paesaggio", "natura"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "rampicante rosso",
+            "autunno",
+            "borgo",
+            "case",
+            "acqua",
+            "riflessi",
+            "collina",
+            "paesaggio",
+            "natura"
+        ]
     },
     {
-        "file": "QR0A1788.jpg",
+        "file": "QR0A1788.JPG",
         "categoria": "paesaggi",
         "titolo": "Tramonto sul Mincio a Borghetto",
-        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "tramonto", "sole", "nuvole", "diga", "acqua", "riflessi", "sagome", "alberi", "sera", "paesaggio"]
+        "tags": [
+            "borghetto sul mincio",
+            "fiume mincio",
+            "mincio",
+            "tramonto",
+            "sole",
+            "nuvole",
+            "diga",
+            "acqua",
+            "riflessi",
+            "sagome",
+            "alberi",
+            "sera",
+            "paesaggio"
+        ]
     },
     {
         "file": "IMG_1480.JPG",
         "categoria": "fiori",
         "titolo": "Prato di tarassaco",
-        "tags": ["tarassaco", "dente di leone", "fiori", "giallo", "prato", "natura", "primavera", "verde", "sfocato", "campo"]
+        "tags": [
+            "tarassaco",
+            "dente di leone",
+            "fiori",
+            "giallo",
+            "prato",
+            "natura",
+            "primavera",
+            "verde",
+            "sfocato",
+            "campo"
+        ]
     },
     {
         "file": "IMG_1481.JPG",
         "categoria": "fiori",
         "titolo": "Doppia corolla gialla",
-        "tags": ["tarassaco", "dente di leone", "fiore", "giallo", "bocciolo", "soffione", "natura", "verde", "primavera", "dettaglio"]
+        "tags": [
+            "tarassaco",
+            "dente di leone",
+            "fiore",
+            "giallo",
+            "bocciolo",
+            "soffione",
+            "natura",
+            "verde",
+            "primavera",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1487.JPG",
         "categoria": "acqua",
         "titolo": "Corso d'acqua veloce",
-        "tags": ["acqua", "torrente", "corrente", "schiuma", "movimento", "roccia", "natura", "lunga esposizione", "flusso"]
+        "tags": [
+            "acqua",
+            "torrente",
+            "corrente",
+            "schiuma",
+            "movimento",
+            "roccia",
+            "natura",
+            "lunga esposizione",
+            "flusso"
+        ]
     },
     {
         "file": "IMG_1488.JPG",
         "categoria": "acqua",
         "titolo": "Roccia e schiuma",
-        "tags": ["acqua", "torrente", "roccia", "schiuma", "bolle", "riflessi", "corrente", "natura", "dettaglio"]
+        "tags": [
+            "acqua",
+            "torrente",
+            "roccia",
+            "schiuma",
+            "bolle",
+            "riflessi",
+            "corrente",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1498.JPG",
         "categoria": "natura",
         "titolo": "Gattici di salice",
-        "tags": ["salice", "gattici", "rami", "germogli", "primavera", "natura", "pianta", "bosco", "verde"]
+        "tags": [
+            "salice",
+            "gattici",
+            "rami",
+            "germogli",
+            "primavera",
+            "natura",
+            "pianta",
+            "bosco",
+            "verde"
+        ]
     },
     {
         "file": "IMG_1499.JPG",
         "categoria": "acqua",
         "titolo": "Cascatella nel muschio",
-        "tags": ["torrente", "acqua", "cascata", "muschio", "rocce", "rami", "bosco", "natura", "riflessi"]
+        "tags": [
+            "torrente",
+            "acqua",
+            "cascata",
+            "muschio",
+            "rocce",
+            "rami",
+            "bosco",
+            "natura",
+            "riflessi"
+        ]
     },
     {
         "file": "IMG_1511.JPG",
         "categoria": "astratta",
         "titolo": "Tronco nell'acqua scura",
-        "tags": ["tronco", "albero", "acqua", "riflessi", "blu", "natura", "dettaglio", "stelo", "superficie"]
+        "tags": [
+            "tronco",
+            "albero",
+            "acqua",
+            "riflessi",
+            "blu",
+            "natura",
+            "dettaglio",
+            "stelo",
+            "superficie"
+        ]
     },
     {
         "file": "IMG_1545.JPG",
         "categoria": "fauna",
         "titolo": "Gerride sull'acqua",
-        "tags": ["insetto", "gerride", "acqua", "ombra", "riflesso", "sasso", "fauna", "natura", "superficie"]
+        "tags": [
+            "insetto",
+            "gerride",
+            "acqua",
+            "ombra",
+            "riflesso",
+            "sasso",
+            "fauna",
+            "natura",
+            "superficie"
+        ]
     },
     {
         "file": "IMG_1600.JPG",
         "categoria": "acqua",
         "titolo": "Schizzo d'acqua",
-        "tags": ["acqua", "schizzo", "gocce", "torrente", "ciottoli", "movimento", "riflessi", "natura", "cristallino"]
+        "tags": [
+            "acqua",
+            "schizzo",
+            "gocce",
+            "torrente",
+            "ciottoli",
+            "movimento",
+            "riflessi",
+            "natura",
+            "cristallino"
+        ]
     },
     {
         "file": "IMG_1605.JPG",
         "categoria": "acqua",
         "titolo": "Corona di gocce",
-        "tags": ["acqua", "gocce", "schizzo", "torrente", "roccia", "movimento", "natura", "trasparenza"]
+        "tags": [
+            "acqua",
+            "gocce",
+            "schizzo",
+            "torrente",
+            "roccia",
+            "movimento",
+            "natura",
+            "trasparenza"
+        ]
     },
     {
         "file": "IMG_1433.JPG",
         "categoria": "macro",
         "titolo": "Sole di primavera",
-        "tags": ["tarassaco", "dente di leone", "fiore", "giallo", "macro", "petali", "natura", "dettaglio", "primavera"]
+        "tags": [
+            "tarassaco",
+            "dente di leone",
+            "fiore",
+            "giallo",
+            "macro",
+            "petali",
+            "natura",
+            "dettaglio",
+            "primavera"
+        ]
     },
     {
         "file": "IMG_1436.JPG",
         "categoria": "fiori",
         "titolo": "Tarassaci nel prato",
-        "tags": ["tarassaco", "dente di leone", "fiori", "giallo", "bocciolo", "prato", "natura", "verde", "profondita di campo"]
+        "tags": [
+            "tarassaco",
+            "dente di leone",
+            "fiori",
+            "giallo",
+            "bocciolo",
+            "prato",
+            "natura",
+            "verde",
+            "profondita di campo"
+        ]
     },
     {
         "file": "IMG_1444.JPG",
         "categoria": "natura",
         "titolo": "Spighe in riva al rio",
-        "tags": ["pianta", "fiori", "spighe", "boccioli", "rami", "torrente", "rocce", "natura", "primavera"]
+        "tags": [
+            "pianta",
+            "fiori",
+            "spighe",
+            "boccioli",
+            "rami",
+            "torrente",
+            "rocce",
+            "natura",
+            "primavera"
+        ]
     },
     {
         "file": "IMG_1465.JPG",
         "categoria": "acqua",
         "titolo": "Getto d'acqua limpida",
-        "tags": ["acqua", "getto", "gocce", "movimento", "luce", "trasparenza", "natura", "dettaglio"]
+        "tags": [
+            "acqua",
+            "getto",
+            "gocce",
+            "movimento",
+            "luce",
+            "trasparenza",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1467.JPG",
         "categoria": "acqua",
         "titolo": "Getto su pietra levigata",
-        "tags": ["acqua", "getto", "schiuma", "roccia", "pietra", "corrente", "natura", "dettaglio"]
+        "tags": [
+            "acqua",
+            "getto",
+            "schiuma",
+            "roccia",
+            "pietra",
+            "corrente",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1468.JPG",
         "categoria": "acqua",
         "titolo": "Gocce sospese sul rio",
-        "tags": ["acqua", "gocce", "schizzo", "getto", "roccia", "schiuma", "natura", "movimento"]
+        "tags": [
+            "acqua",
+            "gocce",
+            "schizzo",
+            "getto",
+            "roccia",
+            "schiuma",
+            "natura",
+            "movimento"
+        ]
     },
     {
         "file": "IMG_1469.JPG",
         "categoria": "fiori",
         "titolo": "Soffioni e steli",
-        "tags": ["soffione", "tarassaco", "semi", "bianco", "steli", "natura", "prato", "dettaglio"]
+        "tags": [
+            "soffione",
+            "tarassaco",
+            "semi",
+            "bianco",
+            "steli",
+            "natura",
+            "prato",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1472.JPG",
         "categoria": "fiori",
         "titolo": "Corolle gialle in fila",
-        "tags": ["tarassaco", "dente di leone", "fiori", "giallo", "steli", "natura", "verde", "primavera"]
+        "tags": [
+            "tarassaco",
+            "dente di leone",
+            "fiori",
+            "giallo",
+            "steli",
+            "natura",
+            "verde",
+            "primavera"
+        ]
     },
     {
         "file": "IMG_1473.JPG",
         "categoria": "fiori",
         "titolo": "Gruppo di tarassaci",
-        "tags": ["tarassaco", "dente di leone", "fiori", "giallo", "soffione", "natura", "dettaglio", "primavera"]
+        "tags": [
+            "tarassaco",
+            "dente di leone",
+            "fiori",
+            "giallo",
+            "soffione",
+            "natura",
+            "dettaglio",
+            "primavera"
+        ]
     },
     {
         "file": "IMG_1479.JPG",
         "categoria": "bianco-e-nero",
         "titolo": "Sagome tra i rami",
-        "tags": ["rami", "foglie", "controluce", "silhoutte", "ombre", "albero", "cielo", "natura"]
+        "tags": [
+            "rami",
+            "foglie",
+            "controluce",
+            "silhoutte",
+            "ombre",
+            "albero",
+            "cielo",
+            "natura"
+        ]
     },
     {
         "file": "IMG_1420.JPG",
         "categoria": "fauna",
         "titolo": "Processionarie su foglie secche",
-        "tags": ["Processionarie", "insetti", "fauna", "foglie secche", "sottobosco", "natura", "primavera", "dettaglio"]
+        "tags": [
+            "Processionarie",
+            "insetti",
+            "fauna",
+            "foglie secche",
+            "sottobosco",
+            "natura",
+            "primavera",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1421.JPG",
         "categoria": "natura",
         "titolo": "Gemme sul ramo",
-        "tags": ["gemme", "ramo", "germogli", "legno", "primavera", "natura", "pianta", "dettaglio"]
+        "tags": [
+            "gemme",
+            "ramo",
+            "germogli",
+            "legno",
+            "primavera",
+            "natura",
+            "pianta",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1423.JPG",
         "categoria": "macro",
         "titolo": "Licheni sul legno",
-        "tags": ["licheni", "funghi", "legno", "ramo", "aghi di pino", "macro", "bosco", "natura", "dettaglio"]
+        "tags": [
+            "licheni",
+            "funghi",
+            "legno",
+            "ramo",
+            "aghi di pino",
+            "macro",
+            "bosco",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1424.JPG",
         "categoria": "macro",
         "titolo": "Colonia di licheni",
-        "tags": ["licheni", "legno", "corteccia", "foglie secche", "macro", "bosco", "natura", "dettaglio"]
+        "tags": [
+            "licheni",
+            "legno",
+            "corteccia",
+            "foglie secche",
+            "macro",
+            "bosco",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1427.JPG",
         "categoria": "fiori",
         "titolo": "Fioritura bianca sul ramo",
-        "tags": ["fiori bianchi", "fiori", "ramo", "primavera", "petali", "natura", "dettaglio"]
+        "tags": [
+            "fiori bianchi",
+            "fiori",
+            "ramo",
+            "primavera",
+            "petali",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1428.JPG",
         "categoria": "macro",
         "titolo": "Lichene arancio sul ramo",
-        "tags": ["lichene", "arancione", "giallo", "ramo", "macro", "natura", "pianta", "dettaglio"]
+        "tags": [
+            "lichene",
+            "arancione",
+            "giallo",
+            "ramo",
+            "macro",
+            "natura",
+            "pianta",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1429.JPG",
         "categoria": "fiori",
         "titolo": "Ramo in fiore",
-        "tags": ["fiori bianchi", "fiori", "ramo", "germogli", "primavera", "natura", "albero"]
+        "tags": [
+            "fiori bianchi",
+            "fiori",
+            "ramo",
+            "germogli",
+            "primavera",
+            "natura",
+            "albero"
+        ]
     },
     {
         "file": "IMG_1430.JPG",
         "categoria": "fiori",
         "titolo": "Corolle bianche e foglie",
-        "tags": ["fiori bianchi", "fiori", "foglie", "ramo", "primavera", "natura", "dettaglio"]
+        "tags": [
+            "fiori bianchi",
+            "fiori",
+            "foglie",
+            "ramo",
+            "primavera",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1431.JPG",
         "categoria": "fiori",
         "titolo": "Fiori bianchi nella luce",
-        "tags": ["fiori bianchi", "fiori", "luce", "foglie", "ramo", "primavera", "natura", "dettaglio"]
+        "tags": [
+            "fiori bianchi",
+            "fiori",
+            "luce",
+            "foglie",
+            "ramo",
+            "primavera",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1432.JPG",
         "categoria": "fiori",
         "titolo": "Boccioli e fiori bianchi",
-        "tags": ["fiori bianchi", "fiori", "boccioli", "ramo", "primavera", "natura", "dettaglio"]
+        "tags": [
+            "fiori bianchi",
+            "fiori",
+            "boccioli",
+            "ramo",
+            "primavera",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1385.JPG",
         "categoria": "natura",
         "titolo": "Ramo davanti allo specchio d'acqua",
-        "tags": ["ramo", "foglie", "acqua", "laghetto", "riflessi", "bosco", "verde", "natura"]
+        "tags": [
+            "ramo",
+            "foglie",
+            "acqua",
+            "laghetto",
+            "riflessi",
+            "bosco",
+            "verde",
+            "natura"
+        ]
     },
     {
         "file": "IMG_1386.JPG",
         "categoria": "natura",
         "titolo": "Foglie verdi sullo sfondo sfocato",
-        "tags": ["foglie", "ramo", "verde", "natura", "pianta", "bosco", "bokeh", "dettaglio"]
+        "tags": [
+            "foglie",
+            "ramo",
+            "verde",
+            "natura",
+            "pianta",
+            "bosco",
+            "bokeh",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1398.JPG",
         "categoria": "fauna",
         "titolo": "Gerride su onde blu",
-        "tags": ["insetto", "gerride", "acqua", "blu", "onde", "riflesso", "fauna", "natura"]
+        "tags": [
+            "insetto",
+            "gerride",
+            "acqua",
+            "blu",
+            "onde",
+            "riflesso",
+            "fauna",
+            "natura"
+        ]
     },
     {
         "file": "IMG_1405.JPG",
         "categoria": "natura",
         "titolo": "Tronco spezzato nel bosco",
-        "tags": ["tronco", "legno", "corteccia", "foglie secche", "sottobosco", "bosco", "natura"]
+        "tags": [
+            "tronco",
+            "legno",
+            "corteccia",
+            "foglie secche",
+            "sottobosco",
+            "bosco",
+            "natura"
+        ]
     },
     {
         "file": "IMG_1408.JPG",
         "categoria": "bianco-e-nero",
         "titolo": "Chioma invernale in b/n",
-        "tags": ["albero", "rami", "bianco e nero", "nuvole", "cielo", "controluce", "natura", "sagoma"]
+        "tags": [
+            "albero",
+            "rami",
+            "bianco e nero",
+            "nuvole",
+            "cielo",
+            "controluce",
+            "natura",
+            "sagoma"
+        ]
     },
     {
         "file": "IMG_1409.JPG",
         "categoria": "fiori",
         "titolo": "Anemone del bosco",
-        "tags": ["anemone", "fiore bianco", "fiori", "sottobosco", "primavera", "natura", "dettaglio"]
+        "tags": [
+            "anemone",
+            "fiore bianco",
+            "fiori",
+            "sottobosco",
+            "primavera",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1410.JPG",
         "categoria": "natura",
         "titolo": "Germoglio tra le foglie secche",
-        "tags": ["germoglio", "foglie", "foglie secche", "terra", "primavera", "rinascita", "natura", "bosco"]
+        "tags": [
+            "germoglio",
+            "foglie",
+            "foglie secche",
+            "terra",
+            "primavera",
+            "rinascita",
+            "natura",
+            "bosco"
+        ]
     },
     {
         "file": "IMG_1413.JPG",
         "categoria": "fauna",
         "titolo": "Insetto sullo stelo verde",
-        "tags": ["insetto", "dittero", "stelo", "erba", "verde", "fauna", "natura", "dettaglio"]
+        "tags": [
+            "insetto",
+            "dittero",
+            "stelo",
+            "erba",
+            "verde",
+            "fauna",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1415.JPG",
         "categoria": "natura",
         "titolo": "Corteccia scortecciata e germoglio",
-        "tags": ["corteccia", "tronco", "legno", "germoglio", "foglie", "natura", "albero", "dettaglio"]
+        "tags": [
+            "corteccia",
+            "tronco",
+            "legno",
+            "germoglio",
+            "foglie",
+            "natura",
+            "albero",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1418.JPG",
         "categoria": "fauna",
         "titolo": "Processionaria nel sottobosco",
-        "tags": ["Processionaria", "insetto", "fauna", "sasso", "foglie secche", "sottobosco", "natura", "dettaglio"]
+        "tags": [
+            "Processionaria",
+            "insetto",
+            "fauna",
+            "sasso",
+            "foglie secche",
+            "sottobosco",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1358.JPG",
         "categoria": "fiori",
         "titolo": "Anemoni bianchi nel bosco",
-        "tags": ["anemone", "fiori bianchi", "fiori", "sottobosco", "primavera", "erba", "natura"]
+        "tags": [
+            "anemone",
+            "fiori bianchi",
+            "fiori",
+            "sottobosco",
+            "primavera",
+            "erba",
+            "natura"
+        ]
     },
     {
         "file": "IMG_1359.JPG",
         "categoria": "fiori",
         "titolo": "Fiore bianco tra l'erba secca",
-        "tags": ["anemone", "fiore bianco", "fiori", "foglie", "erba secca", "primavera", "natura"]
+        "tags": [
+            "anemone",
+            "fiore bianco",
+            "fiori",
+            "foglie",
+            "erba secca",
+            "primavera",
+            "natura"
+        ]
     },
     {
         "file": "IMG_1360.JPG",
         "categoria": "fiori",
         "titolo": "Corolle bianche in sequenza",
-        "tags": ["anemone", "fiori bianchi", "fiori", "sottobosco", "primavera", "natura", "sfocato"]
+        "tags": [
+            "anemone",
+            "fiori bianchi",
+            "fiori",
+            "sottobosco",
+            "primavera",
+            "natura",
+            "sfocato"
+        ]
     },
     {
         "file": "IMG_1361.JPG",
         "categoria": "fiori",
         "titolo": "Ciuffo di anemoni al sole",
-        "tags": ["anemone", "fiori bianchi", "fiori", "foglie", "sole", "primavera", "natura"]
+        "tags": [
+            "anemone",
+            "fiori bianchi",
+            "fiori",
+            "foglie",
+            "sole",
+            "primavera",
+            "natura"
+        ]
     },
     {
         "file": "IMG_1363.JPG",
         "categoria": "fiori",
         "titolo": "Anemone e foglie verdi",
-        "tags": ["anemone", "fiore bianco", "fiori", "foglie", "sottobosco", "primavera", "natura", "dettaglio"]
+        "tags": [
+            "anemone",
+            "fiore bianco",
+            "fiori",
+            "foglie",
+            "sottobosco",
+            "primavera",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1368.JPG",
         "categoria": "natura",
         "titolo": "Foglie nuove controluce",
-        "tags": ["foglie", "ramo", "controluce", "verde", "luce", "primavera", "natura", "bosco"]
+        "tags": [
+            "foglie",
+            "ramo",
+            "controluce",
+            "verde",
+            "luce",
+            "primavera",
+            "natura",
+            "bosco"
+        ]
     },
     {
         "file": "IMG_1371.JPG",
         "categoria": "natura",
         "titolo": "Ramo con gemme chiare",
-        "tags": ["ramo", "gemme", "germogli", "primavera", "verde", "natura", "pianta", "dettaglio"]
+        "tags": [
+            "ramo",
+            "gemme",
+            "germogli",
+            "primavera",
+            "verde",
+            "natura",
+            "pianta",
+            "dettaglio"
+        ]
     },
     {
         "file": "IMG_1373.JPG",
         "categoria": "fiori",
         "titolo": "Fiori bianchi e pervinca",
-        "tags": ["anemone", "pervinca", "fiori bianchi", "fiori viola", "fiori", "sottobosco", "primavera", "natura"]
+        "tags": [
+            "anemone",
+            "pervinca",
+            "fiori bianchi",
+            "fiori viola",
+            "fiori",
+            "sottobosco",
+            "primavera",
+            "natura"
+        ]
     },
     {
         "file": "IMG_1384.JPG",
         "categoria": "natura",
         "titolo": "Legnetto nell'acqua ferma",
-        "tags": ["legno", "ramo", "acqua", "riflessi", "autunno", "natura", "dettaglio"]
+        "tags": [
+            "legno",
+            "ramo",
+            "acqua",
+            "riflessi",
+            "autunno",
+            "natura",
+            "dettaglio"
+        ]
     },
     {
         "file": "Bardi.JPG",
         "categoria": "strutture",
         "titolo": "Castello di Bardi",
-        "tags": ["castello", "architettura", "fortezza", "storia", "strutture"]
+        "tags": [
+            "castello",
+            "architettura",
+            "fortezza",
+            "storia",
+            "strutture"
+        ]
     },
     {
         "file": "Braies.JPG",
         "categoria": "paesaggi",
         "titolo": "Lago di Braies",
-        "tags": ["lago", "montagna", "dolomiti", "acqua", "natura", "paesaggio"]
+        "tags": [
+            "lago",
+            "montagna",
+            "dolomiti",
+            "acqua",
+            "natura",
+            "paesaggio"
+        ]
     },
     {
         "file": "cetoniella.jpg",
         "categoria": "macro",
         "titolo": "Cetoniella",
-        "tags": ["insetto", "macro", "natura", "fiore", "dettaglio", "fauna"]
+        "tags": [
+            "insetto",
+            "macro",
+            "natura",
+            "fiore",
+            "dettaglio",
+            "fauna"
+        ]
     },
     {
         "file": "Cimon delle Pale.jpg",
         "categoria": "bianco-e-nero",
         "titolo": "Cimon delle Pale",
-        "tags": ["pale di san martino", "montagna", "dolomiti", "rocce", "cielo", "paesaggio", "bianco e nero"]
+        "tags": [
+            "pale di san martino",
+            "montagna",
+            "dolomiti",
+            "rocce",
+            "cielo",
+            "paesaggio",
+            "bianco e nero"
+        ]
     },
     {
         "file": "Coniglietto.JPG",
         "categoria": "fauna",
         "titolo": "Coniglietto",
-        "tags": ["animale", "coniglio", "fauna", "prato", "natura"]
+        "tags": [
+            "animale",
+            "coniglio",
+            "fauna",
+            "prato",
+            "natura"
+        ]
     },
     {
         "file": "Foglie.JPG",
         "categoria": "macro",
         "titolo": "Trame di foglia",
-        "tags": ["foglia", "macro", "natura", "dettaglio", "verde", "pianta"]
+        "tags": [
+            "foglia",
+            "macro",
+            "natura",
+            "dettaglio",
+            "verde",
+            "pianta"
+        ]
     },
     {
         "file": "Girasole.jpg",
         "categoria": "fiori",
         "titolo": "Girasole",
-        "tags": ["girasole", "fiore", "estate", "giallo", "natura"]
+        "tags": [
+            "girasole",
+            "fiore",
+            "estate",
+            "giallo",
+            "natura"
+        ]
     },
     {
         "file": "Monte Civetta.jpg",
         "categoria": "paesaggi",
         "titolo": "Monte Civetta",
-        "tags": ["civetta", "montagna", "dolomiti", "parete", "roccia", "paesaggio"]
+        "tags": [
+            "civetta",
+            "montagna",
+            "dolomiti",
+            "parete",
+            "roccia",
+            "paesaggio"
+        ]
     },
     {
         "file": "Riflessi.JPG",
         "categoria": "astratta",
         "titolo": "Giochi di riflessi",
-        "tags": ["riflessi", "acqua", "lago", "natura", "astratta", "paesaggio"]
+        "tags": [
+            "riflessi",
+            "acqua",
+            "lago",
+            "natura",
+            "astratta",
+            "paesaggio"
+        ]
     },
     {
         "file": "Torre Chiara dettaglio.JPG",
         "categoria": "strutture",
         "titolo": "Dettaglio di Torrechiara",
-        "tags": ["castello", "torrechiara", "architettura", "dettaglio", "pietra", "strutture"]
+        "tags": [
+            "castello",
+            "torrechiara",
+            "architettura",
+            "dettaglio",
+            "pietra",
+            "strutture"
+        ]
     },
     {
         "file": "Tramonto.JPG",
         "categoria": "paesaggi",
         "titolo": "Tramonto alpino",
-        "tags": ["tramonto", "sole", "luce", "montagna", "cielo", "paesaggio"]
+        "tags": [
+            "tramonto",
+            "sole",
+            "luce",
+            "montagna",
+            "cielo",
+            "paesaggio"
+        ]
     },
     {
         "file": "Tramonto_1.jpg",
         "categoria": "paesaggi",
         "titolo": "Ultime luci del giorno",
-        "tags": ["tramonto", "colori", "sera", "cielo", "paesaggio"]
+        "tags": [
+            "tramonto",
+            "colori",
+            "sera",
+            "cielo",
+            "paesaggio"
+        ]
     },
     {
         "file": "ulivo.JPG",
         "categoria": "natura",
         "titolo": "Ulivo secolare",
-        "tags": ["ulivo", "albero", "pianta", "natura", "tronco"]
+        "tags": [
+            "ulivo",
+            "albero",
+            "pianta",
+            "natura",
+            "tronco"
+        ]
     },
     {
         "file": "Uva.jpg",
         "categoria": "macro",
         "titolo": "Gusto d'autunno",
-        "tags": ["uva", "frutto", "macro", "autunno", "dettaglio", "natura"]
+        "tags": [
+            "uva",
+            "frutto",
+            "macro",
+            "autunno",
+            "dettaglio",
+            "natura"
+        ]
     }
 ]
