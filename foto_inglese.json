@@ -1,5 +1,173 @@
 [
     {
+        "file": "IMG_3631.jpg",
+        "categoria": "strutture",
+        "titolo": "Torrazzo of Cremona under arch",
+        "tags": ["torrazzo", "cremona cathedral", "duomo di cremona", "cremona", "lombardy", "tower", "bell tower", "arch", "night", "evening", "blue sky", "lighting", "architecture", "history", "brick", "spire"]
+    },
+    {
+        "file": "IMG_3632.jpg",
+        "categoria": "strutture",
+        "titolo": "Torrazzo spire at night",
+        "tags": ["torrazzo", "cremona cathedral", "duomo di cremona", "cremona", "lombardy", "tower", "bell tower", "spire", "night", "night sky", "dark blue", "lighting", "architecture", "history", "brick"]
+    },
+    {
+        "file": "IMG_3634.jpg",
+        "categoria": "strutture",
+        "titolo": "Cremona Cathedral illuminated",
+        "tags": ["cremona cathedral", "duomo di cremona", "cathedral", "cremona", "lombardy", "facade", "rose window", "arches", "night", "evening", "lighting", "architecture", "romanesque", "gothic", "history"]
+    },
+    {
+        "file": "IMG_3635.jpg",
+        "categoria": "strutture",
+        "titolo": "Torrazzo and astronomical clock",
+        "tags": ["torrazzo", "astronomical clock", "cremona cathedral", "duomo di cremona", "cremona", "lombardy", "tower", "night", "lighting", "architecture", "history", "brick", "clock face"]
+    },
+    {
+        "file": "IMG_3639.jpg",
+        "categoria": "strutture",
+        "titolo": "Suspended violin and cherub",
+        "tags": ["violin", "lutherie", "cremona", "cherub", "putto", "angel", "sculpture", "wood", "music", "musical instrument", "suspended", "light", "detail", "art", "museum"]
+    },
+    {
+        "file": "IMG_3640.jpg",
+        "categoria": "strutture",
+        "titolo": "Suspended gilded cherub",
+        "tags": ["cherub", "putto", "angel", "sculpture", "gilded", "gold", "cremona", "art", "detail", "suspended", "light", "dark background", "violin"]
+    },
+    {
+        "file": "IMG_3647.jpg",
+        "categoria": "strutture",
+        "titolo": "Frescoed vault and brickwork",
+        "tags": ["vault", "frescoes", "brick", "brickwork", "arch", "architecture", "cremona", "warm light", "lancet window", "history", "interior", "detail"]
+    },
+    {
+        "file": "QR0A1698.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Houses on Mincio and cypress",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "valeggio sul mincio", "veneto", "village", "houses", "cypress", "bridge", "water", "reflections", "autumn", "landscape", "nature"]
+    },
+    {
+        "file": "QR0A1701.jpg",
+        "categoria": "strutture",
+        "titolo": "Visconti Bridge and Mincio",
+        "tags": ["borghetto sul mincio", "ponte visconteo", "visconti bridge", "mincio river", "mincio", "fortress", "tower", "water", "current", "foam", "reeds", "village", "history", "landscape"]
+    },
+    {
+        "file": "QR0A1703.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Weir and village on Mincio",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "weir", "dam", "cascade", "foam", "village", "houses", "hill", "trees", "ivy", "reeds", "landscape", "water"]
+    },
+    {
+        "file": "QR0A1710.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Red ivy and village",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "ivy", "red leaves", "autumn", "village", "houses", "water", "reflections", "hill", "landscape", "nature"]
+    },
+    {
+        "file": "QR0A1712.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Sun reflections on Mincio",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "reflections", "sun", "water", "light", "village", "red ivy", "autumn", "landscape"]
+    },
+    {
+        "file": "QR0A1713.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Waterside village in backlighting",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "backlighting", "backlit", "sun", "reflections", "water", "village", "houses", "landscape"]
+    },
+    {
+        "file": "QR0A1716.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Valley and cypresses in haze",
+        "tags": ["borghetto sul mincio", "surroundings", "valley", "hills", "cypresses", "avenue", "haze", "mist", "fields", "trees", "landscape", "nature"]
+    },
+    {
+        "file": "QR0A1745.jpg",
+        "categoria": "macro",
+        "titolo": "Grate and rusty chains",
+        "tags": ["borghetto sul mincio", "grate", "chains", "iron", "rust", "rusty", "metal", "wall", "stone", "brick", "light", "detail", "texture"]
+    },
+    {
+        "file": "QR0A1746.jpg",
+        "categoria": "macro",
+        "titolo": "Rusty chain links",
+        "tags": ["borghetto sul mincio", "chain", "links", "iron", "rust", "rusty", "metal", "macro", "detail", "blur", "light", "cobweb"]
+    },
+    {
+        "file": "QR0A1748.jpg",
+        "categoria": "fauna",
+        "titolo": "Swan and tower on Mincio",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "swan", "bird", "wildlife", "tower", "visconti bridge", "reflections", "water", "nature", "landscape"]
+    },
+    {
+        "file": "QR0A1749.jpg",
+        "categoria": "fauna",
+        "titolo": "Swan and tower reflection",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "swan", "bird", "wildlife", "tower", "reflections", "ripples", "waves", "water", "nature"]
+    },
+    {
+        "file": "QR0A1750.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Canal with swan and tower",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "canal", "swan", "tower", "reflections", "yellow wall", "water", "village", "landscape"]
+    },
+    {
+        "file": "QR0A1751.jpg",
+        "categoria": "strutture",
+        "titolo": "Tower and bridge on Mincio",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "tower", "visconti bridge", "bridge", "fortress", "reflections", "water", "reeds", "architecture", "history"]
+    },
+    {
+        "file": "QR0A1757.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Orange house and cypress by river",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "orange house", "cypress", "boat", "water", "current", "trees", "autumn", "landscape", "village"]
+    },
+    {
+        "file": "QR0A1758.jpg",
+        "categoria": "strutture",
+        "titolo": "Orange facade on Mincio",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "facade", "orange house", "cypress", "boat", "chimneys", "branches", "water", "architecture", "village"]
+    },
+    {
+        "file": "QR0A1759.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Village and current on Mincio",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "village", "houses", "tower", "current", "water", "umbrellas", "branches", "landscape"]
+    },
+    {
+        "file": "QR0A1761.jpg",
+        "categoria": "acqua",
+        "titolo": "Mincio current toward tower",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "water", "current", "waves", "foam", "tower", "visconti bridge", "grass", "stone", "nature"]
+    },
+    {
+        "file": "QR0A1769.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Houses overlooking weir",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "houses", "village", "weir", "dam", "cascade", "foam", "reflections", "water", "hill", "landscape"]
+    },
+    {
+        "file": "QR0A1770.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Weir, reeds and village",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "weir", "foam", "reeds", "spikes", "trees", "village", "houses", "water", "landscape", "nature"]
+    },
+    {
+        "file": "QR0A1783.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Red ivy and riverside village",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "red ivy", "autumn", "village", "houses", "water", "reflections", "hill", "landscape", "nature"]
+    },
+    {
+        "file": "QR0A1788.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Sunset over Mincio at Borghetto",
+        "tags": ["borghetto sul mincio", "mincio river", "mincio", "sunset", "sun", "clouds", "weir", "water", "reflections", "silhouettes", "trees", "evening", "landscape"]
+    },
+    {
         "file": "IMG_1480.JPG",
         "categoria": "fiori",
         "titolo": "Dandelion meadow",
@@ -378,3 +546,4 @@
         "tags": ["grape", "fruit", "macro", "autumn", "detail", "nature"]
     }
 ]
+```[cite: 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
