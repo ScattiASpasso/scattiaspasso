@@ -1,5 +1,173 @@
 [
     {
+        "file": "IMG_3631.jpg",
+        "categoria": "strutture",
+        "titolo": "Torrazzo di Cremona sotto l'arco",
+        "tags": ["torrazzo", "duomo di cremona", "cremona", "lombardia", "torre", "campanile", "arco", "notte", "sera", "cielo blu", "illuminazione", "architettura", "storia", "mattoni", "cuspide"]
+    },
+    {
+        "file": "IMG_3632.jpg",
+        "categoria": "strutture",
+        "titolo": "Cuspide del Torrazzo nella notte",
+        "tags": ["torrazzo", "duomo di cremona", "cremona", "lombardia", "torre", "campanile", "cuspide", "notte", "cielo notturno", "blu scuro", "illuminazione", "architettura", "storia", "mattoni"]
+    },
+    {
+        "file": "IMG_3634.jpg",
+        "categoria": "strutture",
+        "titolo": "Duomo di Cremona illuminato",
+        "tags": ["duomo di cremona", "cattedrale", "cremona", "lombardia", "facciata", "rosone", "archi", "notte", "sera", "illuminazione", "architettura", "romanico", "gotico", "storia"]
+    },
+    {
+        "file": "IMG_3635.jpg",
+        "categoria": "strutture",
+        "titolo": "Torrazzo e orologio astronomico",
+        "tags": ["torrazzo", "orologio astronomico", "duomo di cremona", "cremona", "lombardia", "torre", "notte", "illuminazione", "architettura", "storia", "mattoni", "quadrante"]
+    },
+    {
+        "file": "IMG_3639.jpg",
+        "categoria": "strutture",
+        "titolo": "Violino e putto sospesi",
+        "tags": ["violino", "liuteria", "cremona", "putto", "angelo", "scultura", "legno", "musica", "strumento musicale", "sospeso", "luce", "dettaglio", "arte", "museo"]
+    },
+    {
+        "file": "IMG_3640.jpg",
+        "categoria": "strutture",
+        "titolo": "Putto dorato sospeso",
+        "tags": ["putto", "angelo", "scultura", "dorato", "cremona", "arte", "dettaglio", "sospeso", "luce", "sfondo scuro", "violino"]
+    },
+    {
+        "file": "IMG_3647.jpg",
+        "categoria": "strutture",
+        "titolo": "Volta affrescata e mattoni",
+        "tags": ["volta", "affreschi", "mattoni", "arco", "architettura", "cremona", "luce calda", "monofora", "storia", "interno", "dettaglio"]
+    },
+    {
+        "file": "QR0A1698.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Case sul Mincio e cipresso",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "valeggio sul mincio", "veneto", "borgo", "case", "cipresso", "ponte", "acqua", "riflessi", "autunno", "paesaggio", "natura"]
+    },
+    {
+        "file": "QR0A1701.jpg",
+        "categoria": "strutture",
+        "titolo": "Ponte Visconteo e Mincio",
+        "tags": ["borghetto sul mincio", "ponte visconteo", "fiume mincio", "mincio", "fortezza", "torre", "acqua", "corrente", "schiuma", "canne", "borgo", "storia", "paesaggio"]
+    },
+    {
+        "file": "QR0A1703.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Diga e borgo sul Mincio",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "diga", "cascata", "schiuma", "borgo", "case", "collina", "alberi", "edera", "canne", "paesaggio", "acqua"]
+    },
+    {
+        "file": "QR0A1710.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Rampicante rosso e borgo",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "rampicante", "foglie rosse", "autunno", "borgo", "case", "acqua", "riflessi", "collina", "paesaggio", "natura"]
+    },
+    {
+        "file": "QR0A1712.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Riflessi del sole sul Mincio",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "riflessi", "sole", "acqua", "luce", "borgo", "rampicante rosso", "autunno", "paesaggio"]
+    },
+    {
+        "file": "QR0A1713.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Borgo sull'acqua controluce",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "controluce", "sole", "riflessi", "acqua", "borgo", "case", "paesaggio"]
+    },
+    {
+        "file": "QR0A1716.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Valle e cipressi nella foschia",
+        "tags": ["borghetto sul mincio", "dintorni", "valle", "colline", "cipressi", "viale", "foschia", "nebbia", "campi", "alberi", "paesaggio", "natura"]
+    },
+    {
+        "file": "QR0A1745.jpg",
+        "categoria": "macro",
+        "titolo": "Grata e catene arrugginite",
+        "tags": ["borghetto sul mincio", "grata", "catene", "ferro", "ruggine", "arrugginito", "metallo", "muro", "pietra", "mattoni", "luce", "dettaglio", "texture"]
+    },
+    {
+        "file": "QR0A1746.jpg",
+        "categoria": "macro",
+        "titolo": "Maglie di catena arrugginite",
+        "tags": ["borghetto sul mincio", "catena", "maglie", "ferro", "ruggine", "arrugginito", "metallo", "macro", "dettaglio", "sfocato", "luce", "ragnatela"]
+    },
+    {
+        "file": "QR0A1748.jpg",
+        "categoria": "fauna",
+        "titolo": "Cigno e torre sul Mincio",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "cigno", "uccello", "fauna", "torre", "ponte visconteo", "riflessi", "acqua", "natura", "paesaggio"]
+    },
+    {
+        "file": "QR0A1749.jpg",
+        "categoria": "fauna",
+        "titolo": "Cigno e riflesso della torre",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "cigno", "uccello", "fauna", "torre", "riflessi", "onde", "acqua", "natura"]
+    },
+    {
+        "file": "QR0A1750.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Canale con cigno e torre",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "canale", "cigno", "torre", "riflessi", "muro giallo", "acqua", "borgo", "paesaggio"]
+    },
+    {
+        "file": "QR0A1751.jpg",
+        "categoria": "strutture",
+        "titolo": "Torre e ponte sul Mincio",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "torre", "ponte visconteo", "ponte", "fortezza", "riflessi", "acqua", "canne", "architettura", "storia"]
+    },
+    {
+        "file": "QR0A1757.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Casa arancione e cipresso sul fiume",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "casa arancione", "cipresso", "barca", "acqua", "corrente", "alberi", "autunno", "paesaggio", "borgo"]
+    },
+    {
+        "file": "QR0A1758.jpg",
+        "categoria": "strutture",
+        "titolo": "Facciata arancione sul Mincio",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "facciata", "casa arancione", "cipresso", "barca", "camini", "rami", "acqua", "architettura", "borgo"]
+    },
+    {
+        "file": "QR0A1759.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Borgo e corrente sul Mincio",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "borgo", "case", "torre", "corrente", "acqua", "ombrelloni", "rami", "paesaggio"]
+    },
+    {
+        "file": "QR0A1761.jpg",
+        "categoria": "acqua",
+        "titolo": "Corrente del Mincio verso la torre",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "acqua", "corrente", "onde", "schiuma", "torre", "ponte visconteo", "erba", "sasso", "natura"]
+    },
+    {
+        "file": "QR0A1769.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Case affacciate sulla diga",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "case", "borgo", "diga", "cascata", "schiuma", "riflessi", "acqua", "collina", "paesaggio"]
+    },
+    {
+        "file": "QR0A1770.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Diga, canneti e borgo",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "diga", "schiuma", "canneti", "spighe", "alberi", "borgo", "case", "acqua", "paesaggio", "natura"]
+    },
+    {
+        "file": "QR0A1783.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Rampicante rosso e borgo sul fiume",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "rampicante rosso", "autunno", "borgo", "case", "acqua", "riflessi", "collina", "paesaggio", "natura"]
+    },
+    {
+        "file": "QR0A1788.jpg",
+        "categoria": "paesaggi",
+        "titolo": "Tramonto sul Mincio a Borghetto",
+        "tags": ["borghetto sul mincio", "fiume mincio", "mincio", "tramonto", "sole", "nuvole", "diga", "acqua", "riflessi", "sagome", "alberi", "sera", "paesaggio"]
+    },
+    {
         "file": "IMG_1480.JPG",
         "categoria": "fiori",
         "titolo": "Prato di tarassaco",
