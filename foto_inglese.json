@@ -1,5 +1,403 @@
 [
     {
+        "file": "IMG_3238.jpg",
+        "categoria": "fauna",
+        "titolo": "Spider on the web",
+        "tags": [
+            "spider",
+            "arachnid",
+            "web",
+            "spiderweb",
+            "wildlife",
+            "nature",
+            "bokeh",
+            "detail",
+            "insect"
+        ]
+    },
+    {
+        "file": "IMG_3239.jpg",
+        "categoria": "natura",
+        "titolo": "Stems and backlit lights",
+        "tags": [
+            "stems",
+            "grass",
+            "leaves",
+            "backlit",
+            "bokeh",
+            "light",
+            "nature",
+            "undergrowth"
+        ]
+    },
+    {
+        "file": "IMG_3250.jpg",
+        "categoria": "natura",
+        "titolo": "Ivy leaves backlit",
+        "tags": [
+            "ivy",
+            "leaves",
+            "leaf",
+            "dark green",
+            "veins",
+            "nature",
+            "plant",
+            "detail",
+            "bokeh"
+        ]
+    },
+    {
+        "file": "IMG_3253.jpg",
+        "categoria": "natura",
+        "titolo": "Serrated leaves and cobweb",
+        "tags": [
+            "leaves",
+            "cobweb",
+            "web",
+            "branch",
+            "green",
+            "nature",
+            "plant",
+            "detail",
+            "light"
+        ]
+    },
+    {
+        "file": "IMG_3258.jpg",
+        "categoria": "astratta",
+        "titolo": "Spiderweb geometry",
+        "tags": [
+            "spiderweb",
+            "web",
+            "spider",
+            "threads",
+            "geometry",
+            "dark background",
+            "nature",
+            "detail",
+            "abstract"
+        ]
+    },
+    {
+        "file": "IMG_3262.jpg",
+        "categoria": "fiori",
+        "titolo": "Purple cornflowers over water",
+        "tags": [
+            "cornflower",
+            "purple flowers",
+            "flowers",
+            "buds",
+            "stems",
+            "water",
+            "reflections",
+            "nature"
+        ]
+    },
+    {
+        "file": "IMG_3198.jpg",
+        "categoria": "natura",
+        "titolo": "Reddish panicle by the stream",
+        "tags": [
+            "panicle",
+            "seed head",
+            "grass",
+            "red",
+            "stem",
+            "water",
+            "river",
+            "nature",
+            "cobweb"
+        ]
+    },
+    {
+        "file": "IMG_3199.jpg",
+        "categoria": "natura",
+        "titolo": "Dry leaves and silk threads",
+        "tags": [
+            "dry leaves",
+            "stem",
+            "cobweb",
+            "silk",
+            "nature",
+            "bokeh",
+            "green",
+            "detail"
+        ]
+    },
+    {
+        "file": "IMG_3201.jpg",
+        "categoria": "fiori",
+        "titolo": "Purple flower and bud",
+        "tags": [
+            "flower",
+            "purple flower",
+            "bud",
+            "leaves",
+            "green",
+            "light",
+            "nature",
+            "detail"
+        ]
+    },
+    {
+        "file": "IMG_3210.jpg",
+        "categoria": "natura",
+        "titolo": "Web among the greenery",
+        "tags": [
+            "spiderweb",
+            "web",
+            "threads",
+            "insect",
+            "leaves",
+            "green",
+            "nature",
+            "detail"
+        ]
+    },
+    {
+        "file": "IMG_3211.JPG",
+        "categoria": "paesaggi",
+        "titolo": "Round hay bales in meadow",
+        "tags": [
+            "hay bales",
+            "hay",
+            "straw",
+            "countryside",
+            "meadow",
+            "agriculture",
+            "landscape",
+            "nature",
+            "summer"
+        ]
+    },
+    {
+        "file": "IMG_3213.jpg",
+        "categoria": "natura",
+        "titolo": "Grass plumes over the meadow",
+        "tags": [
+            "plumes",
+            "grass",
+            "stem",
+            "red",
+            "meadow",
+            "hay bales",
+            "nature",
+            "detail"
+        ]
+    },
+    {
+        "file": "IMG_3214.jpg",
+        "categoria": "fauna",
+        "titolo": "Blue damselfly over water",
+        "tags": [
+            "dragonfly",
+            "damselfly",
+            "insect",
+            "blue",
+            "water",
+            "reflections",
+            "wildlife",
+            "nature"
+        ]
+    },
+    {
+        "file": "IMG_3217.jpg",
+        "categoria": "fauna",
+        "titolo": "Two damselflies on bramble",
+        "tags": [
+            "dragonfly",
+            "damselflies",
+            "insects",
+            "bramble",
+            "leaves",
+            "water",
+            "wildlife",
+            "nature"
+        ]
+    },
+    {
+        "file": "IMG_3223.jpg",
+        "categoria": "natura",
+        "titolo": "Green stems over water",
+        "tags": [
+            "stems",
+            "plant",
+            "green",
+            "water",
+            "current",
+            "nature",
+            "detail"
+        ]
+    },
+    {
+        "file": "IMG_3224.jpg",
+        "categoria": "fiori",
+        "titolo": "Lilac flower spike",
+        "tags": [
+            "lilac flowers",
+            "purple flowers",
+            "spike",
+            "flowers",
+            "leaves",
+            "stem",
+            "nature",
+            "detail"
+        ]
+    },
+    {
+        "file": "IMG_3146.jpg",
+        "categoria": "natura",
+        "titolo": "Green stem with golden leaf",
+        "tags": [
+            "stem",
+            "leaves",
+            "leaf",
+            "yellow",
+            "green",
+            "grass",
+            "nature",
+            "detail"
+        ]
+    },
+    {
+        "file": "IMG_3147.jpg",
+        "categoria": "fiori",
+        "titolo": "Pale blooms in the light",
+        "tags": [
+            "flowers",
+            "inflorescence",
+            "white",
+            "pale yellow",
+            "stem",
+            "green",
+            "nature",
+            "bokeh"
+        ]
+    },
+    {
+        "file": "IMG_3148.jpg",
+        "categoria": "macro",
+        "titolo": "Rusty chain in the grass",
+        "tags": [
+            "chain",
+            "links",
+            "iron",
+            "rust",
+            "rusty",
+            "metal",
+            "grass",
+            "nature",
+            "detail"
+        ]
+    },
+    {
+        "file": "IMG_3149.jpg",
+        "categoria": "fiori",
+        "titolo": "Pale pink flowers in meadow",
+        "tags": [
+            "pink flowers",
+            "white flowers",
+            "flowers",
+            "bud",
+            "meadow",
+            "trees",
+            "nature"
+        ]
+    },
+    {
+        "file": "IMG_3150.jpg",
+        "categoria": "macro",
+        "titolo": "Petals and stamens backlit",
+        "tags": [
+            "flower",
+            "petals",
+            "stamens",
+            "light pink",
+            "macro",
+            "light",
+            "nature",
+            "detail"
+        ]
+    },
+    {
+        "file": "IMG_3162.jpg",
+        "categoria": "strutture",
+        "titolo": "Wooden fence along the canal",
+        "tags": [
+            "fence",
+            "wood",
+            "posts",
+            "metal strap",
+            "canal",
+            "water",
+            "path",
+            "architecture",
+            "nature"
+        ]
+    },
+    {
+        "file": "IMG_3180.jpg",
+        "categoria": "fiori",
+        "titolo": "Field daisies",
+        "tags": [
+            "daisies",
+            "white flowers",
+            "yellow center",
+            "flowers",
+            "buds",
+            "stems",
+            "nature",
+            "bokeh"
+        ]
+    },
+    {
+        "file": "IMG_3181.jpg",
+        "categoria": "fiori",
+        "titolo": "White petals and bright yellow",
+        "tags": [
+            "daisies",
+            "white flowers",
+            "yellow",
+            "flowers",
+            "bud",
+            "nature",
+            "detail",
+            "bokeh"
+        ]
+    },
+    {
+        "file": "IMG_3194.jpg",
+        "categoria": "fauna",
+        "titolo": "Two damselflies on grass stem",
+        "tags": [
+            "dragonflies",
+            "damselflies",
+            "insects",
+            "stem",
+            "plume",
+            "water",
+            "reflections",
+            "wildlife",
+            "nature"
+        ]
+    },
+    {
+        "file": "IMG_3195.jpg",
+        "categoria": "fauna",
+        "titolo": "Damselfly perched on sprout",
+        "tags": [
+            "dragonfly",
+            "damselfly",
+            "insect",
+            "wings",
+            "sprout",
+            "leaves",
+            "wildlife",
+            "nature",
+            "detail"
+        ]
+    },
+    {
         "file": "IMG_3631.JPG",
         "categoria": "strutture",
         "titolo": "Torrazzo of Cremona under arch",
@@ -1212,3 +1610,5 @@
         ]
     }
 ]
+
+Copia, incolla e via col prossimo aggiornamento del sito 🚀
