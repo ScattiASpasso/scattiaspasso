@@ -1,5 +1,191 @@
 [
     {
+        "file": "QR0A0558.JPG",
+        "categoria": "fiori",
+        "titolo": "Gigli arancioni al sole",
+        "tags": [
+            "giglio",
+            "emerocallide",
+            "fiori",
+            "arancione",
+            "giallo",
+            "boccioli",
+            "steli",
+            "natura",
+            "bokeh"
+        ]
+    },
+    {
+        "file": "QR0A0559.JPG",
+        "categoria": "macro",
+        "titolo": "Cuore e stami del giglio",
+        "tags": [
+            "giglio",
+            "emerocallide",
+            "fiore",
+            "arancione",
+            "giallo",
+            "stami",
+            "petali",
+            "macro",
+            "dettaglio",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A0560.JPG",
+        "categoria": "strutture",
+        "titolo": "Ciotola in pietra su tavolo scuro",
+        "tags": [
+            "ciotola",
+            "mortaio",
+            "pietra",
+            "tavolo",
+            "camino",
+            "interno",
+            "rurale",
+            "tradizione",
+            "storia",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "QR0A0561.JPG",
+        "categoria": "strutture",
+        "titolo": "Oggetti antichi sulla mensola",
+        "tags": [
+            "legno",
+            "rame",
+            "pentola",
+            "mensola",
+            "oggetti antichi",
+            "rurale",
+            "tradizione",
+            "storia",
+            "dettaglio",
+            "bokeh"
+        ]
+    },
+    {
+        "file": "QR0A0449.JPG",
+        "categoria": "strutture",
+        "titolo": "Castello sulla rupe tra i fiori",
+        "tags": [
+            "castello",
+            "fortezza",
+            "rocca",
+            "rupe",
+            "fiori",
+            "erba",
+            "montagna",
+            "collina",
+            "architettura",
+            "storia",
+            "paesaggio",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A0463.JPG",
+        "categoria": "strutture",
+        "titolo": "Fieno e vecchi attrezzi",
+        "tags": [
+            "fieno",
+            "paglia",
+            "attrezzi",
+            "finimenti",
+            "cuoio",
+            "ferro",
+            "cesta",
+            "legno",
+            "stalla",
+            "rurale",
+            "tradizione",
+            "storia",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "QR0A0497.JPG",
+        "categoria": "macro",
+        "titolo": "Dettaglio di roccia grigia",
+        "tags": [
+            "roccia",
+            "pietra",
+            "sasso",
+            "grigio",
+            "texture",
+            "macro",
+            "dettaglio",
+            "natura",
+            "sfocato"
+        ]
+    },
+    {
+        "file": "QR0A0527.JPG",
+        "categoria": "strutture",
+        "titolo": "Scala a chiocciola in pietra",
+        "tags": [
+            "scala",
+            "chiocciola",
+            "gradini",
+            "pietra",
+            "muro",
+            "luce",
+            "ombra",
+            "interno",
+            "architettura",
+            "storia"
+        ]
+    },
+    {
+        "file": "QR0A0529.JPG",
+        "categoria": "macro",
+        "titolo": "Fibre grezze e stoppa",
+        "tags": [
+            "fibre",
+            "stoppa",
+            "canapa",
+            "lino",
+            "fili",
+            "chiaro",
+            "macro",
+            "dettaglio",
+            "texture"
+        ]
+    },
+    {
+        "file": "QR0A0552.JPG",
+        "categoria": "natura",
+        "titolo": "Ragnatela davanti alla finestra",
+        "tags": [
+            "ragnatela",
+            "tela",
+            "fili",
+            "finestra",
+            "luce",
+            "controluce",
+            "interno",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "QR0A0556.JPG",
+        "categoria": "strutture",
+        "titolo": "Muretto in pietra e finestra",
+        "tags": [
+            "pietra",
+            "muro",
+            "parapetto",
+            "finestra",
+            "luce",
+            "ombra",
+            "interno",
+            "architettura",
+            "storia"
+        ]
+    },
+    {
         "file": "IMG_3238.JPG",
         "categoria": "fauna",
         "titolo": "Ragno sulla tela",
