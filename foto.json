@@ -1,5 +1,407 @@
 [
     {
+        "file": "IMG_3238.jpg",
+        "categoria": "fauna",
+        "titolo": "Ragno sulla tela",
+        "tags": [
+            "ragno",
+            "aracnide",
+            "tela",
+            "ragnatela",
+            "fauna",
+            "natura",
+            "bokeh",
+            "dettaglio",
+            "insetto"
+        ]
+    },
+    {
+        "file": "IMG_3239.jpg",
+        "categoria": "natura",
+        "titolo": "Steli e luci controluce",
+        "tags": [
+            "steli",
+            "erba",
+            "foglie",
+            "controluce",
+            "bokeh",
+            "luce",
+            "natura",
+            "sottobosco"
+        ]
+    },
+    {
+        "file": "IMG_3250.jpg",
+        "categoria": "natura",
+        "titolo": "Foglie d'edera in controluce",
+        "tags": [
+            "edera",
+            "foglie",
+            "foglia",
+            "verde scuro",
+            "nervature",
+            "natura",
+            "pianta",
+            "dettaglio",
+            "bokeh"
+        ]
+    },
+    {
+        "file": "IMG_3253.jpg",
+        "categoria": "natura",
+        "titolo": "Foglie seghettate e ragnatela",
+        "tags": [
+            "foglie",
+            "ragnatela",
+            "tela",
+            "ramo",
+            "verde",
+            "natura",
+            "pianta",
+            "dettaglio",
+            "luce"
+        ]
+    },
+    {
+        "file": "IMG_3258.jpg",
+        "categoria": "astratta",
+        "titolo": "Geometrie di ragnatela",
+        "tags": [
+            "ragnatela",
+            "tela",
+            "ragno",
+            "fili",
+            "geometrie",
+            "sfondo scuro",
+            "natura",
+            "dettaglio",
+            "astratta"
+        ]
+    },
+    {
+        "file": "IMG_3262.jpg",
+        "categoria": "fiori",
+        "titolo": "Fiordalisi viola sull'acqua",
+        "tags": [
+            "fiordaliso",
+            "fiori viola",
+            "fiori",
+            "boccioli",
+            "steli",
+            "acqua",
+            "riflessi",
+            "natura"
+        ]
+    },
+    {
+        "file": "IMG_3198.jpg",
+        "categoria": "natura",
+        "titolo": "Pannocchia rossastra sul corso d'acqua",
+        "tags": [
+            "spiga",
+            "pannocchia",
+            "erba",
+            "rosso",
+            "stelo",
+            "acqua",
+            "fiume",
+            "natura",
+            "ragnatela"
+        ]
+    },
+    {
+        "file": "IMG_3199.jpg",
+        "categoria": "natura",
+        "titolo": "Foglie secche e fili di seta",
+        "tags": [
+            "foglie secche",
+            "stelo",
+            "ragnatela",
+            "seta",
+            "natura",
+            "bokeh",
+            "verde",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "IMG_3201.jpg",
+        "categoria": "fiori",
+        "titolo": "Fiore viola e bocciolo",
+        "tags": [
+            "fiore",
+            "fiore viola",
+            "bocciolo",
+            "foglie",
+            "verde",
+            "luce",
+            "natura",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "IMG_3210.jpg",
+        "categoria": "natura",
+        "titolo": "Tela tra il verde",
+        "tags": [
+            "ragnatela",
+            "tela",
+            "fili",
+            "insetto",
+            "foglie",
+            "verde",
+            "natura",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "IMG_3211.JPG",
+        "categoria": "paesaggi",
+        "titolo": "Rotobaloni nel prato",
+        "tags": [
+            "rotoballe",
+            "fieno",
+            "paglia",
+            "campagna",
+            "prato",
+            "agricoltura",
+            "paesaggio",
+            "natura",
+            "estate"
+        ]
+    },
+    {
+        "file": "IMG_3213.jpg",
+        "categoria": "natura",
+        "titolo": "Spighe in primo piano sul prato",
+        "tags": [
+            "spighe",
+            "erba",
+            "stelo",
+            "rosso",
+            "prato",
+            "rotoballe",
+            "natura",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "IMG_3214.jpg",
+        "categoria": "fauna",
+        "titolo": "Zigotto blu sull'acqua",
+        "tags": [
+            "libellula",
+            "zigottero",
+            "damigella",
+            "insetto",
+            "blu",
+            "acqua",
+            "riflessi",
+            "fauna",
+            "natura"
+        ]
+    },
+    {
+        "file": "IMG_3217.jpg",
+        "categoria": "fauna",
+        "titolo": "Due zigotteri sul rovo",
+        "tags": [
+            "libellula",
+            "zigotteri",
+            "damigelle",
+            "insetti",
+            "rovo",
+            "foglie",
+            "acqua",
+            "fauna",
+            "natura"
+        ]
+    },
+    {
+        "file": "IMG_3223.jpg",
+        "categoria": "natura",
+        "titolo": "Steli verdi sull'acqua",
+        "tags": [
+            "steli",
+            "pianta",
+            "verde",
+            "acqua",
+            "corrente",
+            "natura",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "IMG_3224.jpg",
+        "categoria": "fiori",
+        "titolo": "Spiga fiorita lilla",
+        "tags": [
+            "fiori lilla",
+            "fiori viola",
+            "spiga",
+            "fiori",
+            "foglie",
+            "stelo",
+            "natura",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "IMG_3146.jpg",
+        "categoria": "natura",
+        "titolo": "Stelo verde con foglia dorata",
+        "tags": [
+            "stelo",
+            "foglie",
+            "foglia",
+            "giallo",
+            "verde",
+            "erba",
+            "natura",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "IMG_3147.jpg",
+        "categoria": "fiori",
+        "titolo": "Infiorescenze chiare nella luce",
+        "tags": [
+            "fiori",
+            "infiorescenza",
+            "bianco",
+            "giallo chiaro",
+            "stelo",
+            "verde",
+            "natura",
+            "bokeh"
+        ]
+    },
+    {
+        "file": "IMG_3148.jpg",
+        "categoria": "macro",
+        "titolo": "Catena arrugginita nell'erba",
+        "tags": [
+            "catena",
+            "maglie",
+            "ferro",
+            "ruggine",
+            "arrugginito",
+            "metallo",
+            "erba",
+            "natura",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "IMG_3149.jpg",
+        "categoria": "fiori",
+        "titolo": "Fiori rosa chiaro sul prato",
+        "tags": [
+            "fiori rosa",
+            "fiori bianchi",
+            "fiori",
+            "bocciolo",
+            "prato",
+            "alberi",
+            "natura"
+        ]
+    },
+    {
+        "file": "IMG_3150.jpg",
+        "categoria": "macro",
+        "titolo": "Petali e stami in controluce",
+        "tags": [
+            "fiore",
+            "petali",
+            "stami",
+            "rosa chiaro",
+            "macro",
+            "luce",
+            "natura",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "IMG_3162.jpg",
+        "categoria": "strutture",
+        "titolo": "Staccionata in legno lungo il canale",
+        "tags": [
+            "staccionata",
+            "legno",
+            "pali",
+            "fascia metallica",
+            "canale",
+            "acqua",
+            "sentiero",
+            "architettura",
+            "natura"
+        ]
+    },
+    {
+        "file": "IMG_3180.jpg",
+        "categoria": "fiori",
+        "titolo": "Margheritine di campo",
+        "tags": [
+            "margherite",
+            "fiori bianchi",
+            "cuore giallo",
+            "fiori",
+            "boccioli",
+            "steli",
+            "natura",
+            "bokeh"
+        ]
+    },
+    {
+        "file": "IMG_3181.jpg",
+        "categoria": "fiori",
+        "titolo": "Corolle bianche e giallo vivo",
+        "tags": [
+            "margherite",
+            "fiori bianchi",
+            "giallo",
+            "fiori",
+            "bocciolo",
+            "natura",
+            "dettaglio",
+            "bokeh"
+        ]
+    },
+    {
+        "file": "IMG_3194.jpg",
+        "categoria": "fauna",
+        "titolo": "Due zigotteri sullo stelo",
+        "tags": [
+            "libellule",
+            "zigotteri",
+            "damigelle",
+            "insetti",
+            "stelo",
+            "spiga",
+            "acqua",
+            "riflessi",
+            "fauna",
+            "natura"
+        ]
+    },
+    {
+        "file": "IMG_3195.jpg",
+        "categoria": "fauna",
+        "titolo": "Zigotto posato sul germoglio",
+        "tags": [
+            "libellula",
+            "zigottero",
+            "damigella",
+            "insetto",
+            "ali",
+            "germoglio",
+            "foglie",
+            "fauna",
+            "natura",
+            "dettaglio"
+        ]
+    },
+    {
         "file": "IMG_3631.JPG",
         "categoria": "strutture",
         "titolo": "Torrazzo di Cremona sotto l'arco",
@@ -1209,3 +1611,5 @@
         ]
     }
 ]
+
+Nel messaggio qui sotto ti sparo `foto_inglese.json` completo.
