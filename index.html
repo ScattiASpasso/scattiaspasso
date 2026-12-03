@@ -940,6 +940,12 @@
             flex-direction: column;
             padding: 15px;
         }
+        .lightbox {
+            cursor: grab;
+        }
+        .lightbox.is-dragging {
+            cursor: grabbing;
+        }
         .lightbox-content {
             display: flex;
             flex-direction: column;
@@ -948,6 +954,10 @@
             user-select: none;
             -webkit-user-select: none;
             touch-action: pan-y;
+            cursor: grab;
+        }
+        .lightbox.is-dragging .lightbox-content {
+            cursor: grabbing;
         }
         .lightbox img {
             display: block;
@@ -1572,7 +1582,7 @@
     <div id="lightbox" class="lightbox" onclick="closeLightbox()">
         <div class="lightbox-content" onclick="event.stopPropagation()">
             <div class="lightbox-img-wrapper">
-                <img id="lightbox-img" src="" alt="Foto ingrandita" oncontextmenu="return false;">
+                <img id="lightbox-img" src="" draggable="false" alt="Foto ingrandita" oncontextmenu="return false;">
                 <div class="photo-overlay">
                     <div class="lightbox-row">
                         <span id="lightbox-title" class="photo-title"></span>
@@ -2464,37 +2474,57 @@
             let touchStartX = 0;
             let touchStartY = 0;
 
-            contentEl.addEventListener('mousedown', (e) => {
+            lightboxEl.addEventListener('dragstart', (e) => {
+                if (lightboxEl.style.display === 'flex') {
+                    e.preventDefault();
+                }
+            });
+
+            lightboxEl.addEventListener('mousedown', (e) => {
+                if (lightboxEl.style.display !== 'flex') return;
                 if (e.button !== 0) return;
                 if (e.target.closest('button, a, .lightbox-note')) return;
                 isMouseDragging = true;
                 dragStartX = e.clientX;
                 dragStartY = e.clientY;
+                lightboxSuppressClick = false;
             });
 
             window.addEventListener('mousemove', (e) => {
                 if (!isMouseDragging) return;
-                if (Math.abs(e.clientX - dragStartX) > 10) {
+                const moveDx = e.clientX - dragStartX;
+                const moveDy = e.clientY - dragStartY;
+                if (Math.abs(moveDx) > 8 && Math.abs(moveDx) >= Math.abs(moveDy) * 0.8) {
+                    e.preventDefault();
                     lightboxSuppressClick = true;
+                    lightboxEl.classList.add('is-dragging');
                 }
             });
 
             window.addEventListener('mouseup', (e) => {
                 if (!isMouseDragging) return;
                 isMouseDragging = false;
+                lightboxEl.classList.remove('is-dragging');
                 const dx = e.clientX - dragStartX;
                 const dy = e.clientY - dragStartY;
-                if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.15) {
+                if (Math.abs(dx) > 35 && Math.abs(dx) > Math.abs(dy) * 1.05) {
                     lightboxSuppressClick = true;
                     if (dx < 0) {
                         nextLightboxPhoto();
                     } else {
                         prevLightboxPhoto();
                     }
+                    setTimeout(() => {
+                        lightboxSuppressClick = false;
+                    }, 0);
+                } else if (lightboxSuppressClick) {
+                    setTimeout(() => {
+                        lightboxSuppressClick = false;
+                    }, 0);
                 }
             });
 
-            contentEl.addEventListener('click', (e) => {
+            lightboxEl.addEventListener('click', (e) => {
                 if (lightboxSuppressClick) {
                     e.stopPropagation();
                     e.preventDefault();
