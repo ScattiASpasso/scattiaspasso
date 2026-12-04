@@ -1607,7 +1607,7 @@
                         </div>
                     </div>
                     <div class="lightbox-note">
-                        Need the original resolution or a specific print size? <a onclick="openContactModal();">Contact me</a> to request it for free!
+                        Need the original resolution or a specific print size? <a onclick="openContactModal();">Write to me.</a>
                     </div>
                 </div>
             </div>
@@ -2393,6 +2393,8 @@
             const safeName = title ? title.toLowerCase().replace(/[^a-z0-9]/g, '_') + '.jpg' : 'sfondo_ste.jpg';
             downloadBtn.setAttribute('download', safeName);
 
+            activeLightboxPhoto = fileName ? { file: fileName, titolo: title || '' } : null;
+
             if (updateHash && fileName) {
                 history.pushState(null, null, `#foto=${encodeURIComponent(fileName)}`);
             }
@@ -2581,6 +2583,7 @@
         function closeLightbox() {
             document.getElementById('lightbox').style.display = 'none';
             lightboxPhotoIndex = -1;
+            activeLightboxPhoto = null;
             history.pushState(null, null, window.location.pathname + window.location.search);
         }
 
@@ -2678,9 +2681,33 @@
             renderVisiblePhotos(matchingPhotos);
         }
 
+        let activeLightboxPhoto = null;
+        let lastAutoFilledMessage = '';
+
         function openContactModal() {
-            document.getElementById('contact-modal').style.display = 'flex';
-            document.getElementById('form-status').textContent = '';
+            const modal = document.getElementById('contact-modal');
+            const statusEl = document.getElementById('form-status');
+            const msgEl = document.getElementById('message');
+            const lightboxOpen = document.getElementById('lightbox').style.display === 'flex';
+
+            if (statusEl) statusEl.textContent = '';
+
+            if (msgEl) {
+                const currentVal = msgEl.value;
+                const canAutofill = currentVal.trim() === '' || currentVal === lastAutoFilledMessage;
+
+                if (lightboxOpen && activeLightboxPhoto && activeLightboxPhoto.file && canAutofill) {
+                    const titolo = activeLightboxPhoto.titolo || activeLightboxPhoto.file;
+                    const preset = `Hi Stefano, I'm writing regarding the photo "${titolo}" (file: ${activeLightboxPhoto.file}). `;
+                    msgEl.value = preset;
+                    lastAutoFilledMessage = preset;
+                } else if (!lightboxOpen && currentVal === lastAutoFilledMessage) {
+                    msgEl.value = '';
+                    lastAutoFilledMessage = '';
+                }
+            }
+
+            modal.style.display = 'flex';
         }
 
         function closeContactModal() {
@@ -2716,6 +2743,7 @@
                     status.style.color = '#a3d9a5';
                     status.textContent = 'Message sent! I will reply soon.';
                     form.reset();
+                    lastAutoFilledMessage = '';
                     setTimeout(() => {
                         closeContactModal();
                     }, 2000);
