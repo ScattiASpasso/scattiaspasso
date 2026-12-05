@@ -528,6 +528,58 @@
             margin-bottom: 25px;
             font-weight: 600;
         }
+        .info-modal-content {
+            max-width: 780px;
+            max-height: 85vh;
+            overflow-y: auto;
+            padding: 28px 30px;
+        }
+        .info-modal-content > p {
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+            line-height: 1.62;
+        }
+        .info-modal-content > p:last-child {
+            margin-bottom: 0;
+        }
+        .gear-list {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+        .gear-item {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .gear-name {
+            font-size: 0.92rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            color: #6ee7b7;
+            border-left: 3px solid #34d399;
+            padding-left: 10px;
+            line-height: 1.35;
+        }
+        .gear-why {
+            background-color: #0c0c0c;
+            border: 1px solid #1e3329;
+            border-radius: 10px;
+            padding: 11px 14px;
+            margin-left: 13px;
+            color: #c2c2c2;
+            font-size: 0.9rem;
+            line-height: 1.55;
+        }
+        .gear-spec {
+            display: block;
+            font-size: 0.78rem;
+            color: #8ea59b;
+            letter-spacing: 0.4px;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
         .form-group {
             margin-bottom: 18px;
         }
@@ -671,6 +723,18 @@
                 width: 18px;
                 height: 18px;
             }
+            .info-modal-content {
+                padding: 20px 16px;
+            }
+            .gear-name {
+                font-size: 0.84rem;
+                letter-spacing: 0.7px;
+            }
+            .gear-why {
+                margin-left: 8px;
+                padding: 9px 12px;
+                font-size: 0.86rem;
+            }
         }
     </style>
     <script defer src="https://cloud.umami.is/script.js" data-website-id="38d4ade3-e2cb-444d-b45e-6ccc71b71736"></script>
@@ -694,8 +758,8 @@
             </div>
             <nav class="nav-main" style="padding-right: 10px;">
                 <a href="index.html#from-storie" onclick="sessionStorage.setItem('skipIntroFromStorie', '1')">Home</a>
-                <a href="index.html#about" onclick="sessionStorage.setItem('skipIntroFromStorie', '1')">Chi sono</a>
-                <a href="index.html#gear" onclick="sessionStorage.setItem('skipIntroFromStorie', '1')">Attrezzatura</a>
+                <a id="about-nav-link" onclick="openInfoModal('about', this)">Chi sono</a>
+                <a id="gear-nav-link" onclick="openInfoModal('gear', this)">Attrezzatura</a>
                 <input type="text" id="search-input" class="search-input" placeholder="Cerca foto" oninput="handleSearchInput(this.value)">
                 <a class="nav-contact" onclick="openContactModal()">Contattami</a>
                 <a href="storie_inglese.html" class="nav-lang" title="English version" aria-label="English version">
@@ -773,6 +837,92 @@
     <footer>
         &copy; 2026 Scatti a Spasso — Stefano Adami
     </footer>
+
+    <div id="about-modal" class="modal" onclick="closeInfoModalOnOutside(event, 'about-modal')">
+        <div class="modal-content info-modal-content">
+            <span class="close-modal" onclick="closeInfoModal()">&times;</span>
+            <h2>Chi sono</h2>
+            <p style="color: #dcdcdc;">
+                Ciao, sono Stefano Adami.
+            </p>
+            <p style="color: #dcdcdc;">
+                "Scatti a Spasso" nasce dalla voglia di raccogliere gli attimi in cui mi sono preso il tempo per fermarmi a guardare quello che spesso ci scorre davanti troppo in fretta. Di condividerli alla "vecchia maniera". Senza social, algoritmi e like a tutti i costi.
+            </p>
+            <p style="color: #b5b5b5;">
+                Per me la fotografia è passione. È camminare in silenzio tra natura e arte, montagne e città. È stare fermo ad aspettare un cambio di luce o chinarmi su un dettaglio minimo. Non cerco lo scatto perfetto.
+            </p>
+            <p style="color: #b5b5b5;">
+                Tra paesaggi, fauna e macro cerco di portare a casa immagini sincere, legate al momento e al luogo in cui sono nate, senza troppi fronzoli. Se una foto riesce a farti venire voglia di mettere le scarpe e uscire, ha già fatto il suo lavoro.
+            </p>
+            <p style="color: #dcdcdc;">
+                Le foto si possono scaricare liberamente dall'apposito pulsante e ripubblicate purché ne venga citata la fonte. Zero cookie, zero tracciamenti, solo fotografia.
+            </p>
+            <p style="color: #8ea59b; font-size: 0.9rem;">
+                Ti interessa una foto in alta risoluzione? <a onclick="closeInfoModal(); openContactModal();" style="color: #6ee7b7; text-decoration: underline; cursor: pointer;">Scrivimi pure</a>.
+            </p>
+        </div>
+    </div>
+
+    <div id="gear-modal" class="modal" onclick="closeInfoModalOnOutside(event, 'gear-modal')">
+        <div class="modal-content info-modal-content">
+            <span class="close-modal" onclick="closeInfoModal()">&times;</span>
+            <h2>La mia attrezzatura</h2>
+            <div class="gear-list">
+                <div class="gear-item">
+                    <div class="gear-name">Corpo macchina Canon EOS 5D Mark III</div>
+                    <div class="gear-why">
+                        La mia professionale full frame per andare sul sicuro senza compromessi. Completa di obiettivo ha un peso importante, quindi mi accompagna nelle uscite più "importanti" e mai casuali, negli eventi sportivi e teatrali.
+                    </div>
+                </div>
+
+                <div class="gear-item">
+                    <div class="gear-name">Corpo macchina Canon EOS 50D</div>
+                    <div class="gear-why">
+                        Macchina semiprofessionale più compatta e leggera rispetto alla sorella pro, è stata la mia prima fotocamera digitale. Ora usata solo in accoppiata con la 5D. Quando l'attimo è più importante del peso di due fotocamere.
+                    </div>
+                </div>
+
+                <div class="gear-item">
+                    <div class="gear-name">Fotocamera Sony RX10 IV</div>
+                    <div class="gear-why">
+                        <span class="gear-spec">Sensore CMOS da 1", zoom ottico 24–600mm (f/2.4–4.0)</span>
+                        La più usata. Leggera e versatile compromesso tuttofare. Permette di passare dal grandangolo sul paesaggio fino ai 600mm mantenendo una qualità che poco ha da invidiare ad una professionale.
+                    </div>
+                </div>
+
+                <div class="gear-item">
+                    <div class="gear-name">Samsung Galaxy S25 Ultra</div>
+                    <div class="gear-why">
+                        L'ancora di salvezza contro l'attimo fuggente quando non ho con me la fotocamera. Pur montando quadrupla fotocamera 200 MP, ultra-grandangolare da 50 MP, teleobiettivo 5x da 50 MP e teleobiettivo 3x da 10 MP, come qualsiasi smartphone non compete con vere e proprie fotocamere, ma è sufficiente per non rimpiangere di non averle portate.
+                    </div>
+                </div>
+
+                <div class="gear-item">
+                    <div class="gear-name">Obiettivo Canon EF 24-70mm f/2.8L USM</div>
+                    <div class="gear-why">
+                        <span class="gear-spec">Zoom standard professionale f/2.8 ultrasonico</span>
+                        Il tuttofare di qualità per eccellenza tra grandangolo e medio tele. Luminoso, solido e immediato. Il più usato in assoluto.
+                    </div>
+                </div>
+
+                <div class="gear-item">
+                    <div class="gear-name">Canon EF 70-200mm f/2.8L IS USM</div>
+                    <div class="gear-why">
+                        <span class="gear-spec">Telezoom professionale, f/2.8 costante, stabilizzato</span>
+                        Pesa e si sente. Con me a comando pianificato! Quando vado a caccia e la distanza conta. Comprime i piani, stacca il soggetto con uno sfocato morbido.
+                    </div>
+                </div>
+
+                <div class="gear-item">
+                    <div class="gear-name">Canon EF 100mm f/2.8L Macro IS USM</div>
+                    <div class="gear-why">
+                        <span class="gear-spec">Obiettivo macro e medio tele f/2.8 stabilizzato</span>
+                        Quando voglio scendere nei dettagli minuscoli, ma anche per ritratti e scorci ravvicinati con una resa pulita e precisa.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
 
     <div id="install-modal" class="modal" onclick="closeInstallModalOnOutside(event)">
         <div class="modal-content">
@@ -967,12 +1117,39 @@
         window.addEventListener('DOMContentLoaded', () => {
             renderStories();
             updateScrollTopButton();
+
+            const hash = window.location.hash;
+            if (hash === '#about') {
+                openInfoModal('about', document.getElementById('about-nav-link'));
+            } else if (hash === '#gear') {
+                openInfoModal('gear', document.getElementById('gear-nav-link'));
+            }
         });
 
         window.addEventListener('beforeinstallprompt', (e) => {
             e.preventDefault();
             deferredPrompt = e;
         });
+
+        function openInfoModal(panelName, element) {
+            closeInfoModal();
+            const target = document.getElementById(`${panelName}-modal`);
+            if (!target) return;
+            target.style.display = 'flex';
+            if (element) element.classList.add('active');
+        }
+
+        function closeInfoModal() {
+            document.getElementById('about-modal').style.display = 'none';
+            document.getElementById('gear-modal').style.display = 'none';
+            document.querySelectorAll('.nav-main a').forEach(link => link.classList.remove('active'));
+        }
+
+        function closeInfoModalOnOutside(event, modalId) {
+            if (event.target.id === modalId) {
+                closeInfoModal();
+            }
+        }
 
         function openInstallModal() {
             document.getElementById('install-modal').style.display = 'flex';
@@ -999,9 +1176,17 @@
                 closeInstallModal();
                 const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
                 if (isIOS) {
-                    alert("Installazione diretta non disponibile su iPhone/Safari.\n\nPer aggiungere la scorciatoia sulla home:\n1. Tocca il pulsante Condividi (quadrato con la freccia in basso).\n2. Seleziona 'Aggiungi alla schermata Home' e conferma.");
+                    alert("Installazione diretta non disponibile su iPhone/Safari.
+
+Per aggiungere la scorciatoia sulla home:
+1. Tocca il pulsante Condividi (quadrato con la freccia in basso).
+2. Seleziona 'Aggiungi alla schermata Home' e conferma.");
                 } else {
-                    alert("Installazione diretta non disponibile in questo momento.\n\nPer aggiungere la scorciatoia sulla home su Chrome o altri browser:\n1. Apri il menu del browser (i tre puntini).\n2. Seleziona 'Aggiungi a schermata Home' o 'Installa app' e conferma.");
+                    alert("Installazione diretta non disponibile in questo momento.
+
+Per aggiungere la scorciatoia sulla home su Chrome o altri browser:
+1. Apri il menu del browser (i tre puntini).
+2. Seleziona 'Aggiungi a schermata Home' o 'Installa app' e conferma.");
                 }
             }
         }
@@ -1040,6 +1225,14 @@
                 closeContactModal();
             }
         }
+
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeInfoModal();
+                closeContactModal();
+                closeInstallModal();
+            }
+        });
 
         const form = document.getElementById('contact-form');
         form.addEventListener('submit', async function(event) {
