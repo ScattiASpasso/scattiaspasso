@@ -1176,17 +1176,9 @@
                 closeInstallModal();
                 const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) && !window.MSStream;
                 if (isIOS) {
-                    alert("Installazione diretta non disponibile su iPhone/Safari.
-
-Per aggiungere la scorciatoia sulla home:
-1. Tocca il pulsante Condividi (quadrato con la freccia in basso).
-2. Seleziona 'Aggiungi alla schermata Home' e conferma.");
+                    alert("Installazione diretta non disponibile su iPhone/Safari.\n\nPer aggiungere la scorciatoia sulla home:\n1. Tocca il pulsante Condividi (quadrato con la freccia in basso).\n2. Seleziona 'Aggiungi alla schermata Home' e conferma.");
                 } else {
-                    alert("Installazione diretta non disponibile in questo momento.
-
-Per aggiungere la scorciatoia sulla home su Chrome o altri browser:
-1. Apri il menu del browser (i tre puntini).
-2. Seleziona 'Aggiungi a schermata Home' o 'Installa app' e conferma.");
+                    alert("Installazione diretta non disponibile in questo momento.\n\nPer aggiungere la scorciatoia sulla home su Chrome o altri browser:\n1. Apri il menu del browser (i tre puntini).\n2. Seleziona 'Aggiungi a schermata Home' o 'Installa app' e conferma.");
                 }
             }
         }
