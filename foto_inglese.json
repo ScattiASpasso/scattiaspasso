@@ -1,4 +1,391 @@
 [
+   {
+        "file": "IMG_9704.jpg",
+        "categoria": "Macro",
+        "titolo": "Soft-focus leaf detail",
+        "tags": [
+            "leaf",
+            "macro",
+            "detail",
+            "veins",
+            "green",
+            "brown",
+            "red",
+            "bokeh",
+            "nature"
+        ]
+    },
+    {
+        "file": "IMG_9713.jpg",
+        "categoria": "Nature",
+        "titolo": "Samara hanging among leaves",
+        "tags": [
+            "seed",
+            "samara",
+            "leaf",
+            "tree",
+            "sky",
+            "blue",
+            "green",
+            "nature",
+            "backlit"
+        ]
+    },
+    {
+        "file": "IMG_9715.jpg",
+        "categoria": "Macro",
+        "titolo": "Splintered wood in sunlight",
+        "tags": [
+            "wood",
+            "bark",
+            "macro",
+            "texture",
+            "fibers",
+            "dry",
+            "brown",
+            "light",
+            "detail"
+        ]
+    },
+    {
+        "file": "IMG_9717.jpg",
+        "categoria": "Nature",
+        "titolo": "Dry leaves in warm light",
+        "tags": [
+            "leaves",
+            "autumn",
+            "dry",
+            "yellow",
+            "orange",
+            "light",
+            "nature",
+            "detail"
+        ]
+    },
+    {
+        "file": "IMG_9719.jpg",
+        "categoria": "Wildlife",
+        "titolo": "Kitten sleeping behind ironwork",
+        "tags": [
+            "cat",
+            "kitten",
+            "sleeping",
+            "wrought iron",
+            "rust",
+            "shadow",
+            "light",
+            "animal"
+        ]
+    },
+    {
+        "file": "IMG_9722.jpg",
+        "categoria": "Macro",
+        "titolo": "Wild grass spike in backlight",
+        "tags": [
+            "grass",
+            "spike",
+            "macro",
+            "stem",
+            "green",
+            "bokeh",
+            "meadow",
+            "nature"
+        ]
+    },
+    {
+        "file": "IMG_9723.jpg",
+        "categoria": "Nature",
+        "titolo": "Green apples among foliage",
+        "tags": [
+            "apples",
+            "fruit",
+            "tree",
+            "leaves",
+            "green",
+            "orchard",
+            "shadow",
+            "nature"
+        ]
+    },
+    {
+        "file": "QR0A8564.jpg",
+        "categoria": "Nature",
+        "titolo": "Ripe fruit on the branch",
+        "tags": [
+            "fruit",
+            "apples",
+            "quinces",
+            "branch",
+            "leaves",
+            "yellow",
+            "green",
+            "orchard",
+            "nature"
+        ]
+    },
+    {
+        "file": "QR0A8565.jpg",
+        "categoria": "Nature",
+        "titolo": "Branch heavy with fruit",
+        "tags": [
+            "fruit",
+            "branch",
+            "orchard",
+            "leaves",
+            "yellow",
+            "green",
+            "tree",
+            "nature"
+        ]
+    },
+    {
+        "file": "QR0A8566.jpg",
+        "categoria": "Nature",
+        "titolo": "Curved branch with leaves",
+        "tags": [
+            "branch",
+            "leaves",
+            "green",
+            "red",
+            "bokeh",
+            "nature",
+            "plant"
+        ]
+    },
+    {
+        "file": "QR0A8571.jpg",
+        "categoria": "Wildlife",
+        "titolo": "Tabby cat on a timber beam",
+        "tags": [
+            "cat",
+            "kitten",
+            "tabby",
+            "white",
+            "wood",
+            "shadow",
+            "light",
+            "animal"
+        ]
+    },
+    {
+        "file": "QR0A8574.jpg",
+        "categoria": "Nature",
+        "titolo": "Lone pear on a branch",
+        "tags": [
+            "pear",
+            "fruit",
+            "branch",
+            "leaves",
+            "sky",
+            "blue",
+            "tree",
+            "nature"
+        ]
+    },
+    {
+        "file": "QR0A8577.jpg",
+        "categoria": "Structures & Architecture",
+        "titolo": "Brick and mortar low wall",
+        "tags": [
+            "wall",
+            "bricks",
+            "mortar",
+            "architecture",
+            "structure",
+            "bokeh",
+            "outdoor"
+        ]
+    },
+    {
+        "file": "QR0A8578.jpg",
+        "categoria": "Nature",
+        "titolo": "Grapevine leaves against the sky",
+        "tags": [
+            "grapevine",
+            "leaves",
+            "vine",
+            "sky",
+            "blue",
+            "green",
+            "backlit",
+            "nature"
+        ]
+    },
+    {
+        "file": "QR0A8584.jpg",
+        "categoria": "Structures & Architecture",
+        "titolo": "Bell tower seen through a window",
+        "tags": [
+            "window",
+            "bell tower",
+            "architecture",
+            "church",
+            "garden",
+            "reflections",
+            "view"
+        ]
+    },
+    {
+        "file": "QR0A8585.jpg",
+        "categoria": "Nature",
+        "titolo": "Pair of red apples on a branch",
+        "tags": [
+            "apples",
+            "fruit",
+            "red",
+            "yellow",
+            "leaves",
+            "branch",
+            "bokeh",
+            "nature"
+        ]
+    },
+    {
+        "file": "QR0A8586.jpg",
+        "categoria": "Structures & Architecture",
+        "titolo": "Green path along a brick wall",
+        "tags": [
+            "wall",
+            "bricks",
+            "grass",
+            "foliage",
+            "shadow",
+            "light",
+            "path",
+            "structure"
+        ]
+    },
+    {
+        "file": "QR0A8592.jpg",
+        "categoria": "Nature",
+        "titolo": "Split trunk in golden light",
+        "tags": [
+            "wood",
+            "trunk",
+            "split",
+            "fibers",
+            "light",
+            "warm",
+            "nature",
+            "detail"
+        ]
+    },
+    {
+        "file": "QR0A8593.jpg",
+        "categoria": "Nature",
+        "titolo": "Fallen leaves on the ground",
+        "tags": [
+            "leaves",
+            "autumn",
+            "ground",
+            "yellow",
+            "brown",
+            "dry",
+            "nature"
+        ]
+    },
+    {
+        "file": "QR0A8604.jpg",
+        "categoria": "Nature",
+        "titolo": "Row of trees at sunset",
+        "tags": [
+            "trees",
+            "leaves",
+            "row",
+            "sunset",
+            "light",
+            "warm",
+            "meadow",
+            "nature"
+        ]
+    },
+    {
+        "file": "QR0A8605.jpg",
+        "categoria": "Landscapes",
+        "titolo": "Orchard row at dusk",
+        "tags": [
+            "orchard",
+            "trees",
+            "row",
+            "meadow",
+            "sunset",
+            "landscape",
+            "countryside"
+        ]
+    },
+    {
+        "file": "QR0A8606.jpg",
+        "categoria": "Nature",
+        "titolo": "Green branches over an orchard",
+        "tags": [
+            "branches",
+            "leaves",
+            "green",
+            "orchard",
+            "bokeh",
+            "light",
+            "nature"
+        ]
+    },
+    {
+        "file": "QR0A8613.jpg",
+        "categoria": "Nature",
+        "titolo": "Grass stalks in sunset light",
+        "tags": [
+            "grass",
+            "stalks",
+            "seedheads",
+            "sunset",
+            "light",
+            "golden",
+            "sky",
+            "nature"
+        ]
+    },
+    {
+        "file": "QR0A8614.jpg",
+        "categoria": "Nature",
+        "titolo": "Yellow fruit among sunlit leaves",
+        "tags": [
+            "fruit",
+            "quinces",
+            "apples",
+            "yellow",
+            "leaves",
+            "sun",
+            "sky",
+            "nature"
+        ]
+    },
+    {
+        "file": "QR0A8615.jpg",
+        "categoria": "Nature",
+        "titolo": "Sunlit fruit among branches",
+        "tags": [
+            "fruit",
+            "apple",
+            "quince",
+            "branches",
+            "leaves",
+            "light",
+            "bokeh",
+            "nature"
+        ]
+    },
+    {
+        "file": "QR0A8616.jpg",
+        "categoria": "Nature",
+        "titolo": "Yellow fruit on a leafy branch",
+        "tags": [
+            "fruit",
+            "quinces",
+            "yellow",
+            "leaves",
+            "branches",
+            "sun",
+            "nature"
+        ]
+    },
     {
         "file": "QR0A0558.JPG",
         "categoria": "fiori",
