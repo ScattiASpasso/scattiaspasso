@@ -1,4 +1,391 @@
 [
+  {
+        "file": "IMG_9704.jpg",
+        "categoria": "Macro",
+        "titolo": "Dettaglio di foglia sfumata",
+        "tags": [
+            "foglia",
+            "macro",
+            "dettaglio",
+            "nervature",
+            "verde",
+            "marrone",
+            "rosso",
+            "bokeh",
+            "natura"
+        ]
+    },
+    {
+        "file": "IMG_9713.jpg",
+        "categoria": "Natura",
+        "titolo": "Samara sospesa tra le foglie",
+        "tags": [
+            "seme",
+            "samara",
+            "foglia",
+            "albero",
+            "cielo",
+            "azzurro",
+            "verde",
+            "natura",
+            "controluce"
+        ]
+    },
+    {
+        "file": "IMG_9715.jpg",
+        "categoria": "Macro",
+        "titolo": "Legno screpolato al sole",
+        "tags": [
+            "legno",
+            "corteccia",
+            "macro",
+            "texture",
+            "fibre",
+            "secco",
+            "marrone",
+            "luce",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "IMG_9717.jpg",
+        "categoria": "Natura",
+        "titolo": "Foglie secche nella luce",
+        "tags": [
+            "foglie",
+            "autunno",
+            "secche",
+            "giallo",
+            "arancione",
+            "luce",
+            "natura",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "IMG_9719.jpg",
+        "categoria": "Fauna",
+        "titolo": "Gattino addormentato tra le inferriate",
+        "tags": [
+            "gatto",
+            "gattino",
+            "sonno",
+            "ferro battuto",
+            "ruggine",
+            "ombra",
+            "luce",
+            "animale"
+        ]
+    },
+    {
+        "file": "IMG_9722.jpg",
+        "categoria": "Macro",
+        "titolo": "Spiga selvatica in controluce",
+        "tags": [
+            "spiga",
+            "erba",
+            "macro",
+            "stelo",
+            "verde",
+            "bokeh",
+            "prato",
+            "natura"
+        ]
+    },
+    {
+        "file": "IMG_9723.jpg",
+        "categoria": "Natura",
+        "titolo": "Mele verdi tra il fogliame",
+        "tags": [
+            "mele",
+            "frutta",
+            "albero",
+            "foglie",
+            "verde",
+            "frutteto",
+            "ombra",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A8564.jpg",
+        "categoria": "Natura",
+        "titolo": "Frutti maturi sul ramo",
+        "tags": [
+            "frutta",
+            "mele",
+            "cotogne",
+            "ramo",
+            "foglie",
+            "giallo",
+            "verde",
+            "frutteto",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A8565.jpg",
+        "categoria": "Natura",
+        "titolo": "Ramo carico di frutti",
+        "tags": [
+            "frutta",
+            "ramo",
+            "frutteto",
+            "foglie",
+            "giallo",
+            "verde",
+            "albero",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A8566.jpg",
+        "categoria": "Natura",
+        "titolo": "Ramo ricurvo con foglie",
+        "tags": [
+            "ramo",
+            "foglie",
+            "verde",
+            "rosso",
+            "bokeh",
+            "natura",
+            "pianta"
+        ]
+    },
+    {
+        "file": "QR0A8571.jpg",
+        "categoria": "Fauna",
+        "titolo": "Gatto tigrato su una trave",
+        "tags": [
+            "gatto",
+            "gattino",
+            "tigrato",
+            "bianco",
+            "legno",
+            "ombra",
+            "luce",
+            "animale"
+        ]
+    },
+    {
+        "file": "QR0A8574.jpg",
+        "categoria": "Natura",
+        "titolo": "Pera solitaria sul ramo",
+        "tags": [
+            "pera",
+            "frutta",
+            "ramo",
+            "foglie",
+            "cielo",
+            "azzurro",
+            "albero",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A8577.jpg",
+        "categoria": "Strutture e Architetture",
+        "titolo": "Muretto in mattoni e malta",
+        "tags": [
+            "muro",
+            "mattoni",
+            "malta",
+            "architettura",
+            "struttura",
+            "bokeh",
+            "esterno"
+        ]
+    },
+    {
+        "file": "QR0A8578.jpg",
+        "categoria": "Natura",
+        "titolo": "Foglie di vite contro il cielo",
+        "tags": [
+            "vite",
+            "foglie",
+            "pampini",
+            "cielo",
+            "azzurro",
+            "verde",
+            "controluce",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A8584.jpg",
+        "categoria": "Strutture e Architetture",
+        "titolo": "Campanile visto da una finestra",
+        "tags": [
+            "finestra",
+            "campanile",
+            "architettura",
+            "chiesa",
+            "giardino",
+            "riflessi",
+            "scorcio"
+        ]
+    },
+    {
+        "file": "QR0A8585.jpg",
+        "categoria": "Natura",
+        "titolo": "Coppia di mele rosse sul ramo",
+        "tags": [
+            "mele",
+            "frutta",
+            "rosso",
+            "giallo",
+            "foglie",
+            "ramo",
+            "bokeh",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A8586.jpg",
+        "categoria": "Strutture e Architetture",
+        "titolo": "Vicolo verde lungo il muro di mattoni",
+        "tags": [
+            "muro",
+            "mattoni",
+            "erba",
+            "vegetazione",
+            "ombra",
+            "luce",
+            "scorcio",
+            "struttura"
+        ]
+    },
+    {
+        "file": "QR0A8592.jpg",
+        "categoria": "Natura",
+        "titolo": "Tronco spezzato nella luce dorata",
+        "tags": [
+            "legno",
+            "tronco",
+            "spezzato",
+            "fibre",
+            "luce",
+            "calda",
+            "natura",
+            "dettaglio"
+        ]
+    },
+    {
+        "file": "QR0A8593.jpg",
+        "categoria": "Natura",
+        "titolo": "Foglie cadute al suolo",
+        "tags": [
+            "foglie",
+            "autunno",
+            "terreno",
+            "giallo",
+            "marrone",
+            "secche",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A8604.jpg",
+        "categoria": "Natura",
+        "titolo": "Filare d'alberi al tramonto",
+        "tags": [
+            "alberi",
+            "foglie",
+            "filare",
+            "tramonto",
+            "luce",
+            "calda",
+            "prato",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A8605.jpg",
+        "categoria": "Paesaggi",
+        "titolo": "Filare nel frutteto a fine giornata",
+        "tags": [
+            "frutteto",
+            "alberi",
+            "filare",
+            "prato",
+            "tramonto",
+            "paesaggio",
+            "campagna"
+        ]
+    },
+    {
+        "file": "QR0A8606.jpg",
+        "categoria": "Natura",
+        "titolo": "Rami verdi sullo sfondo del frutteto",
+        "tags": [
+            "rami",
+            "foglie",
+            "verde",
+            "frutteto",
+            "bokeh",
+            "luce",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A8613.jpg",
+        "categoria": "Natura",
+        "titolo": "Steli d'erba nella luce del tramonto",
+        "tags": [
+            "erba",
+            "steli",
+            "spighe",
+            "tramonto",
+            "luce",
+            "dorata",
+            "cielo",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A8614.jpg",
+        "categoria": "Natura",
+        "titolo": "Frutti gialli tra le foglie al sole",
+        "tags": [
+            "frutta",
+            "cotogne",
+            "mele",
+            "giallo",
+            "foglie",
+            "sole",
+            "cielo",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A8615.jpg",
+        "categoria": "Natura",
+        "titolo": "Frutto illuminato tra i rami",
+        "tags": [
+            "frutta",
+            "mela",
+            "cotogna",
+            "rami",
+            "foglie",
+            "luce",
+            "bokeh",
+            "natura"
+        ]
+    },
+    {
+        "file": "QR0A8616.jpg",
+        "categoria": "Natura",
+        "titolo": "Frutti gialli su un ramo frondoso",
+        "tags": [
+            "frutta",
+            "cotogne",
+            "giallo",
+            "foglie",
+            "rami",
+            "sole",
+            "natura"
+        ]
+    },
     {
         "file": "QR0A0558.JPG",
         "categoria": "fiori",
